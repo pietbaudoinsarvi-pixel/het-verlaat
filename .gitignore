@@ -1,0 +1,7 @@
+PROMPTS.md
+PROMPTS-VAKKEN.md
+.vercel
+node_modules
+*.log
+.DS_Store
+Thumbs.db

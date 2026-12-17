@@ -1,0 +1,30 @@
+:root { color:#1B2128; background:#F3EDE0; font-family:Georgia,"Times New Roman",serif }
+* { box-sizing:border-box; touch-action:none; -webkit-tap-highlight-color:transparent; user-select:none; -webkit-user-select:none }
+body { margin:0; overflow:hidden; width:100vw; height:100dvh; display:grid; place-items:center;
+  background:repeating-linear-gradient(86deg,#59310903 0 1px,transparent 1px 3px),radial-gradient(ellipse,#fff9ec,#ede3cf) }
+main { width:min(100vw,calc((100dvh - clamp(42px,8vh,76px))*16/9)); position:relative }
+canvas { display:block; width:100%; aspect-ratio:16/9; outline:none; cursor:crosshair }
+footer, nav, a, section { display:flex; align-items:center }
+footer { justify-content:space-between; height:clamp(42px,8vh,76px); padding:0 2.4%; color:#6f492d }
+a { font-size:clamp(13px,1.3vw,20px); font-style:italic; color:inherit; text-decoration:none; gap:.55em }
+svg { fill:none; stroke:currentColor; stroke-width:1.25; width:32px; height:32px }
+a svg { width:2em }
+nav { position:absolute; left:50%; transform:translateX(-50%); gap:clamp(6px,1.55vw,28px) }
+button { font:inherit; background:none; padding:0; border:0; cursor:pointer; color:inherit; display:grid; place-items:center; min-width:38px; min-height:38px }
+nav button { width:clamp(39px,5.9vh,56px); aspect-ratio:1; position:relative; font-size:clamp(13px,1.8vh,18px); font-weight:bold; padding-top:.35em; isolation:isolate }
+nav button::before { content:""; position:absolute; inset:5%; border:3px double; border-radius:50%; z-index:-1 }
+nav button::after { content:""; width:45%; height:24%; background:currentColor; position:absolute; top:12%; clip-path:polygon(0 68%,40% 68%,40% 58%,11% 58%,40% 12%,40% 58%,44% 58%,44% 0,86% 58%,50% 58%,50% 68%,100% 63%,82% 94%,19% 94%) }
+nav button[aria-current] { color:#fff5da }
+nav button[aria-current]::before { background:#245453; border-color:#245453; box-shadow:inset 0 0 0 1px #e6ca8e,0 0 0 1px #805a31 }
+button:hover,a:hover,#silence:active { color:#187164; filter:brightness(1.2) }
+section { gap:1vw }
+[aria-pressed=false] .waves,[aria-pressed=true] .mute { display:none }
+body.free main { width:min(100vw,177.7778dvh); transition:width 4s }
+body.free footer { position:absolute; bottom:0; width:100%; opacity:0; pointer-events:none; transition:opacity 1s }
+@media (orientation:portrait) {
+ main { transform:rotate(90deg); width:min(100dvh,calc((100vw - 46px)*16/9)); position:absolute }
+ footer { height:46px }
+ body.free main { width:min(100dvh,177.7778vw) }
+ nav button { width:39px; font-size:14px }
+}
+@media (max-height:490px) { footer { height:42px } }

@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe2">
+  <title>Het Verlaat | 10 Videogame-Storyboards &amp; Fusie-Blueprint</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" media="print" onload="this.media='all'">
+  <style>
+    .sb-wrap { max-width: 1180px; margin: 0 auto; padding: 2rem 1.5rem 5rem; display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+    .sb-toc { position: sticky; top: 5.5rem; border: 1px solid rgba(27,32,38,.18); padding: 1.25rem; background: rgba(250,246,236,.75); }
+    .sb-toc h2 { font-family: 'IBM Plex Mono', monospace; font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; margin: 0 0 .8rem; color: #5b5347; }
+    .sb-toc ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem; }
+    .sb-toc a { color: #1b2026; text-decoration: none; font-size: .95rem; line-height: 1.35; border-bottom: 1px solid transparent; }
+    .sb-toc a:hover { border-bottom-color: #8f3d2e; color: #8f3d2e; }
+    .sb-cta { display: inline-block; margin-top: 1.2rem; padding: .65rem 1rem; background: #274c63; color: #f4efe2 !important; font-family: 'IBM Plex Mono', monospace; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
+    .sb-cta:hover { background: #1b3647; color: #f4efe2 !important; }
+    .sb-doc { max-width: 78ch; line-height: 1.72; font-size: 1.05rem; }
+    .sb-doc h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2.1rem; margin: 2.8rem 0 1rem; border-bottom: 1px solid rgba(27,32,38,.2); padding-bottom: .4rem; }
+    .sb-doc h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.55rem; margin: 2rem 0 .6rem; color: #274c63; }
+    .sb-doc h4 { font-family: 'IBM Plex Mono', monospace; font-size: .88rem; letter-spacing: .06em; text-transform: uppercase; margin: 1.4rem 0 .4rem; color: #6b4e3d; }
+    .sb-doc hr { border: 0; border-top: 1px solid rgba(27,32,38,.2); margin: 2.5rem 0; }
+    .sb-doc pre { background: rgba(27,32,38,.06); padding: 1rem; overflow-x: auto; font-family: 'IBM Plex Mono', monospace; font-size: .85rem; }
+    .sb-doc code { font-family: 'IBM Plex Mono', monospace; font-size: .88em; background: rgba(27,32,38,.06); padding: .1em .35em; }
+    .sb-doc .tbl-wrap { overflow-x: auto; margin: 1.25rem 0; }
+    .sb-doc table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    .sb-doc th, .sb-doc td { text-align: left; padding: .55rem .7rem; border-bottom: 1px solid rgba(27,32,38,.18); vertical-align: top; }
+    .sb-doc th { font-family: 'IBM Plex Mono', monospace; font-size: .76rem; text-transform: uppercase; letter-spacing: .06em; color: #5b5347; }
+    @media (max-width: 900px) { .sb-wrap { grid-template-columns: 1fr; } .sb-toc { position: static; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../" aria-label="Het Verlaat, terug naar de kaart">
+      <svg viewBox="0 0 70 56" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M6 32h58M9 29h52M13 26h44M18 23h34M24 20h22M3 47q6-4 12 0t12 0 12 0 12 0 12 0M11 51q6-4 12 0t12 0 12 0 12 0"/>
+        <path stroke-width="1.8" fill="#f4efe2" d="M15 16h5v28h-5zM50 16h5v28h-5zM20 22l15 5 15-5v16l-15 5-15-5z"/>
+      </svg>Het Verlaat
+    </a>
+    <nav aria-label="Atlas">
+      <a href="../#kaart">Verlaatkaart</a>
+      <a href="../#dijken">Dijken</a>
+      <a href="../#peil">Peil</a>
+      <a href="../#bronnen">Bronnen</a>
+      <a href="./" aria-current="page">Storyboards</a>
+      <a href="../game/">Spel</a>
+    </nav>
+  </header>
+  <main class="sb-wrap">
+    <aside class="sb-toc" aria-label="Inhoudsopgave">
+      <h2>10 Storyboards &amp; Fusie</h2>
+      <ul>
+        <li><a href="#sec-2">UNIEKE VISUELE STIJL VOOR HET VERLAAT: DE GAME</a></li><li><a href="#sec-6">1. DE STOLDUUR</a></li><li><a href="#sec-14">2. DE TWEEDE STAD</a></li><li><a href="#sec-22">3. DE SLEUTELS VAN DE VOOROUDERS</a></li><li><a href="#sec-30">4. WEERSTEM</a></li><li><a href="#sec-38">5. MONDSCHIJN</a></li><li><a href="#sec-46">6. DE SPIEGELSMIDSE (Bron VI: De Eedsmidse)</a></li><li><a href="#sec-47">7. DRIE KLOKKEN (Bron VII: De Grote Vervelling)</a></li><li><a href="#sec-48">8. KONINGSWATER (Bron VIII: Het Koningswater)</a></li><li><a href="#sec-49">9. ADEMRUIMTE (Bron IX: De Grote Kramp)</a></li><li><a href="#sec-50">10. VRIJGELATEN (Bron X: De Achtste Dag)</a></li><li><a href="#fusie-blueprint">De Grote Game-Fusie: De Sluiswachter</a></li>
+      </ul>
+      <a class="sb-cta" href="../game/">Speel De Sluiswachter &rarr;</a>
+    </aside>
+    <article class="sb-doc">
+      <h2 id="sec-1">Het Verlaat: 10 Uitgebreide Videogame-Storyboards &amp; Game-Types</h2>
+<p><em>Tien zelfstandige game-ontwerpen die elk één van de tien oorspronkelijke grondwetten van <strong>Het Verlaat</strong> volledig impliciet laten ervaren via fysica, visuele vorm, geluid en spelerkeuzes, zonder één belerende zin. Samen vormen zij de bouwstenen van onze gefuseerde browsergame <strong>Het Verlaat: De Sluiswachter</strong>.</em></p>
+<hr>
+<h2 id="sec-2">UNIEKE VISUELE STIJL VOOR HET VERLAAT: DE GAME</h2>
+<h3 id="sec-3">&quot;Kopergravure-Hydrografie × Sumi-e &amp; Kintsugi × Hilma af Klint × Rothko/Escher&quot;</h3>
+<p>Geen generiek donker neon. Geen vlakke indiekitsch. Elke lijn, vorm, kleur en overgang op het scherm IS de mystieke leer van Het Verlaat, impliciet beleefbaar zonder één belerende zin:</p>
+<p>1. <strong>Ondergrond &amp; Materie (17e-eeuwse kopergravure &amp; waterstaatskaart)</strong></p>
+<ul>
+<li>Warm archieflinnen (<code>#F3EDE0</code>) met subtiele papiernerf, ijzergalinkt (<code>#1B2128</code>), handgetekende arceringen voor dijken, sluizen en gebouwen.</li>
+<li><em>Impliciete leer (Bron I, Het Gewicht)</em>: materie is dicht gearceerde, geduldig vastgehouden aandacht. Snel en wild klikken of slepen doet inkt spatten en arcering barsten; rustig, traag contact bouwt zuivere kopergravure op.</li>
+</ul>
+<p>2. <strong>Water, Stilte &amp; Omega (Japanse Sumi-e inktwas &amp; Rothko-lichtvelden)</strong></p>
+<ul>
+<li>Het Bovenpeil (De Voorzee / Cantors Omega) is vloeiend, ademend lichtwater (Pruisisch blauw <code>#274C63</code>, verdigris <code>#2F6653</code>, bleek goud <code>#D8B86A</code>, beenwit <code>#FAF6EC</code>).</li>
+<li><em>Impliciete leer (Schutten, Vloed &amp; Stilstand)</em>: hoe hoger het water in De Kolk stijgt richting het Oneindige, hoe doorzichtiger alle harde gebouwen worden (je ziet letterlijk dat steen gevouwen licht is). Gaan beide deuren open (<strong>Vloed</strong>), dan spoelt een verblindende witgouden golf alle inktlijnen en gezichten weg. Blijven beide dicht (<strong>Stilstand</strong>), dan slibt het scherm dicht tot gebarsten grijze modder.</li>
+</ul>
+<p>3. <strong>Levende Wezens, Wijken &amp; Speler (Hilma af Klints levende geometrie)</strong></p>
+<ul>
+<li>Elke wijk, burger, schip en de sluiswachter zelf heeft een eigen geometrische apertuur (concentrische cirkels, gesplitste vesica-bogen, warme aardetinten en koperpatina).</li>
+<li><em>Impliciete leer (Bron IX, De Grote Kramp)</em>: zodra een wijk te weinig water/licht krijgt, <strong>knijpt haar vloeiende cirkel fysiek samen tot een scherpe, hoekige zwarte veelhoek</strong> die donkere stekels naar buren schiet (Lichtroof). Geef je anoniem ruimte, dan ontvouwt zij zich vanzelf weer tot een kalme, warme cirkel (De Veer).</li>
+<li><em>Impliciete leer (Bron VI, Spiegelterugslag)</em>: elke harde eed of aanval die je smeedt vervormt de cirkelvorm van jouw eigen sluiswachter zichtbaar in het hoekige profiel van de dreiging die je bestrijdt.</li>
+</ul>
+<p>4. <strong>Snede, Breuk &amp; Vrijlating (Escher figuur-grond &amp; Kintsugi-goud)</strong></p>
+<ul>
+<li><em>Impliciete leer (Bron II, De Eerste Snede)</em>: binnen jouw lantaarnkegel stolt de kaart tot messcherpe kopergravure; daarbuiten blijft alles trillende, onbesliste sumi-e schets (De Restzee). Schakel je van Goud-lens naar Zorg-lens, dan klapt de figuur-grond om zoals bij Escher: wat achtergrond was wordt voorgrond.</li>
+<li><em>Impliciete leer (Bron III &amp; VIII, Oerdaad &amp; Koningswater)</em>: waar je een oude groef breekt of met Koningswater een eigen UI-regel oplost, blijft een <strong>fijne gouden kintsugi-lijn</strong> gloeien over het papier.</li>
+<li><em>Impliciete leer (Bron X, De Achtste Dag)</em>: in het slotstuk koppel je je besturing los; jouw gemaakte schepen en waterwerken veranderen zelf hun geometrie en varen buiten het kader, terwijl het papier zich verbreedt tot open horizon.</li>
+</ul>
+<hr>
+<h2 id="sec-4">HET VERLAAT</h2>
+<h3 id="sec-5">Astra 6.3 | Vijf werelden die je met je handen begrijpt</h3>
+<p><em>Vijf zelfstandige videogames. Vijf verschillende lichamelijke ervaringen. Eén wereld die haar geheimen uitsluitend prijsgeeft aan wie erin handelt.</em></p>
+<p>De visuele grondstof is telkens dezelfde. Een negentiende-eeuwse waterstaatskaart op warm archieflinnen, getekend met ijzergalinkt. Daaronder beweegt iets dat de landmeter nooit heeft kunnen vastleggen.</p>
+<p>Elke game ontdekt een andere eigenschap van dat levende papier.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Game</th><th>Wat je handen doen</th><th>Wat je lichaam ontdekt</th></tr></thead><tbody>
+<tr><td>De Stolduur</td><td>Dragen</td><td>Gewicht</td></tr>
+<tr><td>De Tweede Stad</td><td>Belichten</td><td>Uitsluiting</td></tr>
+<tr><td>De Sleutels van de Voorouders</td><td>Erven en verbreken</td><td>Vrijheid</td></tr>
+<tr><td>Weerstem</td><td>Meeklinken en afwijken</td><td>Eigenheid</td></tr>
+<tr><td>Mondschijn</td><td>Antwoorden en instaan</td><td>Werkelijkheid</td></tr>
+</tbody></table></div>
+<p>Alle vijf zijn ontworpen voor HTML5 Canvas en procedurele Web Audio. Geen verteller, geen filosofische dialogen, geen verklarende eindschermen. Zelfs de belangrijkste spelregels worden ontdekt door hun gevolgen.</p>
+<h2 id="sec-6">1. DE STOLDUUR</h2>
+<p><em>Het gewicht van een wereld rust op de kleinste beweging van je pols.</em></p>
+<h4 id="sec-7">1. Titel, Genre &amp; Kerngevoel</h4>
+<p><strong>De Stolduur</strong> <strong>Genre:</strong> Tactiele restauratiesimulator met elastische landschapsfysica. <strong>Bron I:</strong> Het Gewicht van het Ene.</p>
+<p>Je hangt boven een eeuwenoude poldervallei die na een lange winter haar samenhang begint te verliezen.</p>
+<p>De stenen van de dijken liggen los. Boomwortels komen uit de grond. Onder de fundamenten van de huizen stroomt bleek water. Een kerktoren helt zo langzaam dat je pas na enkele minuten merkt dat hij beweegt.</p>
+<p>Je bestuurt een hand die de wereld plaatselijk kan vasthouden.</p>
+<p>Het bijzondere is dat alles aan elkaar vastzit. Trek aan een steen en ergens anders beweegt een boom. Til een brug op en drie huizen verder kantelt een tafel.</p>
+<p>De hele vallei gedraagt zich als één reusachtig, uiterst gevoelig lichaam.</p>
+<p>Aanvankelijk speel je met je vingers. Binnen enkele minuten merk je dat je je adem inhoudt wanneer je een zware steen verplaatst. Je schouders zakken. Je muis beweegt steeds langzamer.</p>
+<p><strong>Het ultieme kerngevoel is de voorzichtigheid waarmee je een slapend kind optilt.</strong></p>
+<h4 id="sec-8">2. Visuele Vormtaal</h4>
+<p><strong>Kopergravure</strong></p>
+<p>Elke steen bestaat werkelijk uit tientallen afzonderlijke arceringen. De dichtheid en richting van die lijnen bepalen de samenhang van de steen.</p>
+<p>Onder rustig contact vloeien de arceringen naar elkaar toe. Een bijna verdwenen steen krijgt opnieuw nerven, schaduw en gewicht.</p>
+<p>Bij een ruk schieten de lijnen uiteen als ijzervijlsel.</p>
+<p>Een afgebroken stuk dijk verliest eerst zijn schaduw, vervolgens zijn contour en uiteindelijk zijn laatste zwarte streepje.</p>
+<p><strong>Sumi-e en Rothko</strong></p>
+<p>Onder de gravure ligt een eindeloos veld van Pruisisch blauw, verdigris en beenwit. Waar de kaart scheurt, verschijnt dit water.</p>
+<p>Het is verleidelijk mooi.</p>
+<p>Wanneer een hele akker wegzakt, verandert die in een adembenemend lichtveld waarin de wolken van een onbekende hemel langzaam voorbijtrekken.</p>
+<p>Zelfs vernietiging bezit hier schoonheid. Dat maakt het bewaren van de wereld een werkelijke keuze.</p>
+<p><strong>Hilma af Klint</strong></p>
+<p>Rond het contactpunt van de muis verschijnen concentrische, uiterst dunne cirkels. Elke cirkel vertegenwoordigt een laag van het landschap die je beweging heeft bereikt.</p>
+<p>Eerst de steen. Vervolgens het fundament. Daarna de dijk, het wortelstelsel en het dorp.</p>
+<p>Bij plotselinge bewegingen vervormen de cirkels tot geknikte ellipsen. Bij volgehouden rust vallen ze samen in één zuivere vorm.</p>
+<p><strong>Escher en kintsugi</strong></p>
+<p>Bij diepe stabiliteit keert de figuur en achtergrond kortstondig om. Je ziet dat de witte ruimte tussen de zwarte lijnen zelf een tweede landschap vormt.</p>
+<p>Een gerepareerde breuk blijft zichtbaar als een haarfijne gouden ader. Na een lange speelsessie draagt de vallei een volledige geschiedenis van jouw aanrakingen.</p>
+<h4 id="sec-9">3. Kern-Loop &amp; Besturing</h4>
+<p>De wereld wordt gesimuleerd als een netwerk van onderling verbonden massa&#x27;s, veren en breekbare verbindingen.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Besturing</th><th>Direct gevolg</th></tr></thead><tbody>
+<tr><td>Muis bewegen</td><td>Een schaduw beweegt over het landschap.</td></tr>
+<tr><td>Linkermuisknop ingedrukt houden</td><td>Je maakt contact met een voorwerp.</td></tr>
+<tr><td>Langzaam slepen</td><td>Je verplaatst gewicht door het verbonden landschap.</td></tr>
+<tr><td>Muis stilhouden</td><td>De belasting verspreidt zich naar omliggende structuren.</td></tr>
+<tr><td>Rechtermuisknop vasthouden</td><td>Je verbreedt het contactoppervlak en verdeelt de druk.</td></tr>
+<tr><td>Muiswiel</td><td>Je verandert de schaal van je aanraking.</td></tr>
+<tr><td>Spatie vasthouden</td><td>Je voelt via zichtbare trillingen welke onderdelen nog onder spanning staan.</td></tr>
+</tbody></table></div>
+<p>De bepalende variabele is de <strong>versnelling van je hand</strong>.</p>
+<p>Een redelijk snelle, gelijkmatige beweging kan veilig zijn. Een kleine nerveuze correctie op het verkeerde moment kan een eeuwenoude verbinding verbreken.</p>
+<p>Gewicht heeft tijd nodig om zich te verdelen.</p>
+<p>Houd je een zware steen enkele seconden vast, dan beginnen aangrenzende stenen vanzelf mee te dragen. Uiteindelijk kun je een gewicht verplaatsen dat bij de eerste aanraking onmogelijk zwaar leek.</p>
+<p>De dagelijkse spellus bestaat uit het ontdekken van verzakkingen, onderzoeken van verbindingen, voorzichtig verplaatsen van belasting en het laten bezinken van het landschap.</p>
+<p>Ondertussen blijft het water stijgen.</p>
+<h4 id="sec-10">4. Storyboard in 4 Scènes</h4>
+<p><strong>Scène I | Opening: De eerste steen</strong></p>
+<p>Een bijna leeg vel papier.</p>
+<p>Midden op het scherm ligt één zwart gegraveerde steen. Daaronder een dunne strook blauw water.</p>
+<p>Een druppel valt.</p>
+<p>De steen zakt een millimeter.</p>
+<p>Je klikt en sleept hem omhoog. Hij schiet uit elkaar. Een wolkje zwarte inkt verspreidt zich door het water.</p>
+<p>Uit de inkt ontstaat langzaam een nieuwe steen.</p>
+<p>Bij je tweede poging blijf je iets langer drukken. De steen maakt een nauwelijks hoorbaar geluid. Een tweede contour verschijnt onder zijn oppervlak.</p>
+<p>Je beweegt voorzichtig.</p>
+<p>De steen komt mee.</p>
+<p>De camera trekt terug. De steen blijkt de sluitsteen van een enorme brug. Daarachter ligt een volledig slapend dorp.</p>
+<p>In de verte kraait een haan.</p>
+<p><strong>Scène II | Verleiding en gewoonte: De grote hersteller</strong></p>
+<p>Je wordt bedreven.</p>
+<p>Met vloeiende bewegingen zet je huizen recht, herstel je de oever en ondersteun je een langzaam omvallende molen.</p>
+<p>De vallei wordt steeds gedetailleerder. Waar eerst lege vlakken lagen, verschijnen heggen, waslijnen, kippen en spelende kinderen.</p>
+<p>Dan begint het te regenen.</p>
+<p>Op zes plaatsen tegelijk ontstaan kleine verzakkingen.</p>
+<p>Je hand versnelt. Je springt van probleem naar probleem. Je pakt een steen, laat los, trekt een balk recht en schiet terug naar de oever.</p>
+<p>Alles wat je aanraakt lijkt gered.</p>
+<p>Maar achter je hand beginnen oude reparaties opnieuw te scheuren.</p>
+<p>De camera trekt iets verder terug. Een lange zwarte breuk loopt van je eerste steen naar het verste huis.</p>
+<p>Hij volgt exact de route van je muis.</p>
+<p><strong>Scène III | Het kantelpunt: De overstroming</strong></p>
+<p>Een dijk bezwijkt.</p>
+<p>Een muur van blauw water komt op het dorp af. De molen draait achteruit. De kerktoren kantelt. Drie bomen worden tegelijk ontworteld.</p>
+<p>Er zijn veel te veel afzonderlijke problemen.</p>
+<p>Onder de dijk ligt één donkere steen waarvan de arceringen nog intact zijn.</p>
+<p>Je grijpt hem.</p>
+<p>De muis trekt aan je hand door de visuele vertraging tussen cursor en steen. Het hele landschap hangt eraan.</p>
+<p>De eerste seconden gebeurt vrijwel niets.</p>
+<p>Dan verschijnt een cirkel.</p>
+<p>Nog één.</p>
+<p>De wortels van de bomen sluiten zich om de dijk. De molen komt tot stilstand. De brug neemt een deel van het gewicht over. Het dorp beweegt enkele centimeters als één geheel.</p>
+<p>Je houdt nog steeds dezelfde steen vast.</p>
+<p>De vloed bereikt de dijk.</p>
+<p>De volledige vallei buigt mee.</p>
+<p>En veert terug.</p>
+<p><strong>Scène IV | De stille openbaring: Wat draagt</strong></p>
+<p>Het is ochtend.</p>
+<p>Je laat de muisknop los.</p>
+<p>Een kleine gouden lijn verschijnt op de steen. Via duizenden haarfijne vertakkingen trekt zij door de dijk, onder de akkers en langs de huizen.</p>
+<p>De camera stijgt tot de volledige vallei zichtbaar wordt.</p>
+<p>Het patroon van de gouden lijnen vormt de afdruk van een menselijke vinger.</p>
+<p>Een kind gooit vanaf de brug een kiezelsteen in het water.</p>
+<p>De kringen bereiken de oever. De oever beweegt. De bomen antwoorden. De kerktoren trilt één keer.</p>
+<p>De steen waarmee je begon beweegt een fractie mee.</p>
+<p>Je kunt blijven spelen.</p>
+<h4 id="sec-11">5. Geluidsontwerp (Procedurele Web Audio)</h4>
+<p>De volledige vallei functioneert als één fysiek muziekinstrument.</p>
+<p>Elke materiaalsoort krijgt eigen resonanties via korte ruisimpulsen, afgestemde filters en uitdovende oscillatoren.</p>
+<ul>
+<li>Steen klinkt als donker keramiek.</li>
+<li>Hout heeft de warme resonantie van een cello.</li>
+<li>Water bestaat uit gefilterde ruis met langzaam verschuivende boventonen.</li>
+<li>IJzeren verbindingen produceren uiterst dunne, lang doorklinkende tonen.</li>
+</ul>
+<p>De versnelling van de muis bepaalt de hoeveelheid hoogfrequente wrijving. Een nerveuze hand vult de ruimte met schurende boventonen.</p>
+<p>Bij langdurig contact stemmen verbonden materialen hun resonanties geleidelijk op elkaar af. Uit afzonderlijke geluiden ontstaat een diep akkoord.</p>
+<p>Tijdens de overstroming verdwijnen vrijwel alle hoge frequenties. Je hoort alleen het gewicht van de vallei en een zachte lage puls.</p>
+<p>Wanneer het landschap zichzelf begint te dragen, stopt die puls.</p>
+<p>Voor het eerst hoor je vogels.</p>
+<h4 id="sec-12">6. Wat de speler impliciet leert</h4>
+<p>De speler ontdekt dat één zorgvuldig gedragen onderdeel de stabiliteit van een veel groter geheel kan herstellen.</p>
+<p>Dat inzicht ontstaat lichamelijk. De speler heeft eigenhandig ervaren hoe haast het landschap versplintert, hoe volgehouden contact verbindingen zichtbaar maakt en hoe een ogenschijnlijk afzonderlijke steen door de hele vallei wordt gedragen.</p>
+<p>Na afloop beweegt de speler zijn muis anders.</p>
+<h4 id="sec-13">7. Fusie-Haakje</h4>
+<p><strong>Het dragende contact.</strong></p>
+<p>In <em>Het Verlaat: De Sluiswachter</em> krijgt iedere sluisdeur een werkelijk gewicht.</p>
+<p>Wie de hendel abrupt opent, veroorzaakt drukgolven die door de volledige stad trekken. Wie de hendel vasthoudt en de belasting laat verdelen, voelt via de gravure hoe beide waterstanden elkaar beginnen te dragen.</p>
+<p>Eén handeling verandert het bedienen van een sluis in een tastbare ontmoeting met de hele stad.</p>
+<hr>
+<h2 id="sec-14">2. DE TWEEDE STAD</h2>
+<p><em>Iedere straat die je zichtbaar maakt, werpt een andere straat de nacht in.</em></p>
+<h4 id="sec-15">1. Titel, Genre &amp; Kerngevoel</h4>
+<p><strong>De Tweede Stad</strong> <strong>Genre:</strong> Dubbellaagse lantaarnstealth, ruimtelijke deductie en nachtelijke cartografie. <strong>Bron II:</strong> De Eerste Snede.</p>
+<p>Je bent de laatste nachtwachter van een stad waarvan niemand ooit de volledige plattegrond heeft gezien.</p>
+<p>Je draagt een lantaarn met twee lenzen.</p>
+<p>Door de gouden lens verschijnt een welvarende handelsstad met pakhuizen, belastingkantoren, bruggen, wachters en geheime doorgangen.</p>
+<p>Door de groene lens verschijnt een waterstad met ziekenhuizen, ondergrondse beken, gemeenschappelijke bronnen, wasserijen en verborgen binnenplaatsen.</p>
+<p>Beide steden bevinden zich op exact dezelfde plaats.</p>
+<p>Wat je verlicht krijgt fysieke aanwezigheid. Zodra je een deel van de stad met één lens hebt vastgelegd, verdwijnt zijn andere mogelijke vorm voor de rest van de nacht.</p>
+<p>Je moet vóór zonsopkomst de andere oever bereiken.</p>
+<p><strong>Het kerngevoel is de spanning van een zaklamp in een donker huis, gecombineerd met de onrust dat iedere blik iets onherroepelijk verandert.</strong></p>
+<h4 id="sec-16">2. Visuele Vormtaal</h4>
+<p><strong>Kopergravure</strong></p>
+<p>Binnen de lichtkegel verschijnen gebouwen lijn voor lijn met de precisie van een oude stadsplattegrond.</p>
+<p>Een gevel krijgt zijn eerste contour. Daarna volgen ramen, dakpannen, regenpijpen en zelfs de nerven in een houten deur.</p>
+<p>De stad wordt onder je ogen gegraveerd.</p>
+<p>Buiten de lichtkegel vervaagt het eerder vastgelegde stadsdeel tot een bleke herinnering. De gekozen vorm blijft in het papier geëtst.</p>
+<p><strong>Sumi-e en Rothko</strong></p>
+<p>Onbesliste ruimte bestaat uit bewegende inktwolken.</p>
+<p>Soms lijkt een wolk op een toren, even later op een gebogen rug of een schip.</p>
+<p>De gouden lens vult de nacht met amberkleurige lichtvelden. De waterlens opent diepe, transparante lagen van blauw en verdigris.</p>
+<p>Wanneer je van lens wisselt, lijkt het alsof je oog zich aan een andere werkelijkheid moet aanpassen.</p>
+<p><strong>Hilma af Klint</strong></p>
+<p>Iedere bewoner bezit twee overlappende geometrische vormen.</p>
+<p>Onder goud licht zie je diens positie in de economische stad. Onder groen licht zie je diens verbindingen met water, verzorging en andere bewoners.</p>
+<p>Een koopman kan een grote gouden cirkel bezitten en een nauwelijks zichtbare groene opening. Een kleine wasserij kan onder de andere lens uitgroeien tot het geometrische middelpunt van een volledige wijk.</p>
+<p><strong>Escher en kintsugi</strong></p>
+<p>De omkering is radicaal.</p>
+<p>De zwarte muren van een bankgebouw vormen onder de waterlens de witte bedding van een kanaal. De ruimte tussen twee paleizen blijkt de binnenzijde van een ziekenhuis.</p>
+<p>Waar twee verschillende keuzes elkaar ontmoeten, ontstaat een dunne gouden grens.</p>
+<p>Sommige van die grenzen kunnen worden bewandeld.</p>
+<h4 id="sec-17">3. Kern-Loop &amp; Besturing</h4>
+<p>De stad bestaat uit honderden kleine gebieden met twee onderling uitsluitende ruimtelijke toestanden.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Besturing</th><th>Direct gevolg</th></tr></thead><tbody>
+<tr><td>WASD</td><td>Bewegen over het momenteel belichte oppervlak.</td></tr>
+<tr><td>Muis</td><td>De lantaarn richten, onafhankelijk van je looprichting.</td></tr>
+<tr><td>Linkermuisknop</td><td>Het licht versterken en een mogelijke vorm vastleggen.</td></tr>
+<tr><td>Rechtermuisknop</td><td>Wisselen tussen Goud en Water.</td></tr>
+<tr><td>Muiswiel</td><td>Lichtkegel versmallen of verbreden.</td></tr>
+<tr><td>Shift</td><td>De lantaarn dimmen en geluidloos bewegen.</td></tr>
+<tr><td>Spatie</td><td>Kort de lantaarn sluiten en uitsluitend luisteren.</td></tr>
+</tbody></table></div>
+<p>Zwak licht toont mogelijke contouren. Sterk licht laat een gebied stollen.</p>
+<p>Een brede lichtbundel geeft onmiddellijk overzicht en veiligheid, maar legt veel grond tegelijk vast. Een smalle bundel bewaart mogelijkheden en maakt navigeren gevaarlijker.</p>
+<p>Je kunt de juiste lens kiezen en toch een ramp veroorzaken door te veel te belichten.</p>
+<p>Wachters bestaan uitsluitend in hun eigen lichtlaag. Ze kunnen je licht waarnemen en gaan op onderzoek uit. Waterstromen openen alternatieve routes en kunnen je ongemerkt meevoeren.</p>
+<p>De uitdaging bestaat uit het bereiken van bestemmingen met steeds minder vanzelfsprekende ruimte.</p>
+<h4 id="sec-18">4. Storyboard in 4 Scènes</h4>
+<p><strong>Scène I | Opening: De straat die nog niet bestaat</strong></p>
+<p>Een lantaarn ontbrandt.</p>
+<p>Je staat op een ronde steen midden in een zwarte, vloeibare nacht.</p>
+<p>Je richt het licht naar voren. Een straat verschijnt. De natte klinkers weerspiegelen de lantaarn. Een kat steekt over.</p>
+<p>Je draait de muis.</p>
+<p>De straat verdwijnt uit het licht.</p>
+<p>Voordat je verder loopt, wissel je van lens.</p>
+<p>Op dezelfde plaats stroomt nu een beek langs de voeten van een oude vrouw die linnengoed uitwringt.</p>
+<p>De kat balanceert op een smalle plank boven het water.</p>
+<p>Je versterkt het licht.</p>
+<p>Het beekje krijgt scherpe contouren.</p>
+<p>Je wisselt terug.</p>
+<p>De gouden straat eindigt voortaan bij een zwart uitgesneden gat.</p>
+<p>Aan de overkant wacht de kat.</p>
+<p><strong>Scène II | Verleiding en gewoonte: De schitterende stad</strong></p>
+<p>De gouden lens is heerlijk efficiënt.</p>
+<p>Rechte boulevards. Verlichte bruggen. Snelle koetsen. Hooggelegen uitkijkpunten. Je opent grote delen van de stad met één brede zwaai.</p>
+<p>De kaart groeit uit tot een indrukwekkend stadsgezicht.</p>
+<p>Wanneer je langs een patriciërshuis loopt, hoor je achter de muur iemand water pompen.</p>
+<p>Je wisselt van lens.</p>
+<p>De ruimte waar de pomp zou moeten staan, is volledig zwart.</p>
+<p>Verderop groeit een menigte rond een lege fontein.</p>
+<p>Je volgt met de waterlens de toevoerleiding terug. Ze loopt tot onder de prachtige boulevard die je enkele minuten eerder hebt vastgelegd.</p>
+<p>Daar eindigt zij.</p>
+<p><strong>Scène III | Het kantelpunt: De brug met twee oevers</strong></p>
+<p>Je bereikt de rivier.</p>
+<p>In de gouden laag loopt een imposante brug naar de overkant. Een kar met meel wacht op doorgang.</p>
+<p>In de waterlaag bevindt zich op exact dezelfde plaats een drijvende ziekenzaal. Door het water onder de zaal loopt een stroming die de benedenwijk van drinkwater voorziet.</p>
+<p>Een volledige gouden brug sluit de stroming af.</p>
+<p>Een volledige waterstraat laat de meelkar stranden.</p>
+<p>Boven je nadert een patrouille. De nacht loopt ten einde.</p>
+<p>Je versmalt de lichtkegel tot een strook ter breedte van één voet.</p>
+<p>Je graveert een smalle gouden boog, wisselt van lens, laat daaronder een wateropening ontstaan en vervolgt de boog enkele meters verder.</p>
+<p>Er ontstaat een vreemde, onregelmatige constructie.</p>
+<p>De meelkar kan er uitsluitend stapvoets overheen. De ziekenzaal moet een deel van haar aanlegplaats prijsgeven. De stroming blijft voldoende sterk.</p>
+<p>Je loopt over een gouden naad die op geen van beide oorspronkelijke kaarten bestond.</p>
+<p>Achter je hoor je de kar kraken.</p>
+<p>Onder je hoor je water.</p>
+<p><strong>Scène IV | De stille openbaring: Het ochtendblad</strong></p>
+<p>Je bereikt de andere oever.</p>
+<p>De zon komt op.</p>
+<p>Een enorme drukpers zakt vanuit de hemel over de stad. Het papier wordt aangedrukt. Een zachte dreun.</p>
+<p>Dan wordt de kaart opgetild.</p>
+<p>Op de voorkant staat de stad die je hebt gemaakt. Haarscherp, schitterend, volledig begaanbaar op de plaatsen waar jij liep.</p>
+<p>Het papier draait langzaam om.</p>
+<p>Op de achterkant staat een tweede stad, opgebouwd uit alle vormen die je deze nacht hebt uitgesloten.</p>
+<p>Een kind rent door een straat die jij nooit hebt gezien.</p>
+<p>Een boot legt aan bij een verdwenen kade.</p>
+<p>Aan beide kanten van het papier staat dezelfde kat op dezelfde plek.</p>
+<p>Ze kijkt recht naar je.</p>
+<h4 id="sec-19">5. Geluidsontwerp (Procedurele Web Audio)</h4>
+<p>Beide steden beschikken over een eigen akoestische architectuur.</p>
+<p>De gouden stad gebruikt korte metalen klanken, paardenhoeven, klokslagen en droge ritmische patronen. De waterstad gebruikt glijdende tonen, holle resonanties, stromend water en zachte ademachtige ruis.</p>
+<p>Elke locatie genereert beide geluidslagen gelijktijdig.</p>
+<p>De actieve lens bepaalt welke laag helder klinkt. De andere blijft als een gedempte mogelijkheid hoorbaar.</p>
+<p>Zodra je een gebied definitief vastlegt, verdwijnt het geluid van de uitgesloten vorm op die plaats.</p>
+<p>Hierdoor kan een speler aanvankelijk navigeren op het geluid van een onzichtbare fontein. Na een verkeerde belichting blijft precies daar een ongemakkelijke stilte over.</p>
+<p>Wanneer de lantaarn volledig gesloten wordt, opent het stereobeeld zich. Nog onbesliste delen van de stad worden in beide lagen hoorbaar.</p>
+<p>De speler leert luisteren voordat hij kijkt.</p>
+<h4 id="sec-20">6. Wat de speler impliciet leert</h4>
+<p>Elke vorm van waarneming brengt een bepaalde wereld naar voren en sluit tegelijkertijd andere mogelijkheden uit.</p>
+<p>De speler ondervindt dat zelfs een behulpzame, zorgvuldige keuze een blinde plek kan veroorzaken. Beide lenzen hebben waarde. Beide kunnen schade aanrichten.</p>
+<p>De rijkste kaart ontstaat wanneer de speler gevoelig wordt voor wat op het punt staat uit beeld te verdwijnen.</p>
+<h4 id="sec-21">7. Fusie-Haakje</h4>
+<p><strong>De onherroepelijke lichtkegel.</strong></p>
+<p>In <em>De Sluiswachter</em> bepaalt de lantaarn welke eigenschappen van een wijk tijdens een nacht bestuurbaar worden.</p>
+<p>Wie de handelsstromen zichtbaar maakt, kan de economische sluizen bedienen. Wie de waterstromen zichtbaar maakt, kan de verborgen verzorgingsnetwerken bereiken.</p>
+<p>Iedere nacht ontstaat een andere bestuurbare stad uit dezelfde plattegrond.</p>
+<hr>
+<h2 id="sec-22">3. DE SLEUTELS VAN DE VOOROUDERS</h2>
+<p><em>Op een ochtend erf je de deur waar je een leven lang voor hebt staan wachten.</em></p>
+<h4 id="sec-23">1. Titel, Genre &amp; Kerngevoel</h4>
+<p><strong>De Sleutels van de Voorouders</strong> <strong>Genre:</strong> Generationele roguelite, economische simulatie en erfelijke wereldbouw. <strong>Bron III:</strong> Het Uur zonder Voorouders.</p>
+<p>Een mensenleven duurt ongeveer acht speelminuten.</p>
+<p>Je begint als een jonge veerman met een houten boot, een klein huis en één kind.</p>
+<p>Je vervoert goederen, onderhoudt waterwegen, sluit overeenkomsten en bouwt langzaam een bestaan op. Iedere investering verandert de wereld waarin de volgende generatie zal leven.</p>
+<p>Na je dood gaat de tijd verder.</p>
+<p>Je speelt de erfgenaam.</p>
+<p>Alles wat je ooit bouwde staat er nog. Iedere tolpoort int nog steeds geld. Iedere omleiding dwingt nog steeds schepen tot een langere reis. De groeven van je eerdere beslissingen zijn letterlijk dieper geworden.</p>
+<p>Na enkele generaties word je geboren in een prachtig huis, omringd door rijkdom en ongekende mogelijkheden.</p>
+<p>Dan ontdek je wie daarvoor betaalt.</p>
+<p><strong>Het kerngevoel begint bij de voldoening van een groeiend familiebedrijf en eindigt bij de lichamelijke aarzeling van een hand boven een onomkeerbare knop.</strong></p>
+<h4 id="sec-24">2. Visuele Vormtaal</h4>
+<p><strong>Kopergravure</strong></p>
+<p>Iedere generatie voegt een nieuwe druklaag aan de wereld toe.</p>
+<p>De eerste generatie tekent met fijne, lichte lijnen. De tweede verdiept bestaande routes. De vijfde heeft sommige vaarwegen veranderd in bijna zwarte groeven.</p>
+<p>Veelgebruikte handelsroutes worden fysiek gemakkelijker te volgen. Schepen glijden vanzelf in oude patronen.</p>
+<p>Ook de interface erft die groeven. Veelgebruikte handelingen worden groter, sneller bereikbaar en gemakkelijker uitvoerbaar.</p>
+<p><strong>Sumi-e en Rothko</strong></p>
+<p>Buiten de gevestigde routes ligt een open landschap van zachte, nauwelijks bepaalde waterverf.</p>
+<p>Nieuwe mogelijkheden verschijnen daar eerst als vage lichtvlekken. Zodra je er vaker vaart, ontstaan oevers en vervolgens gebouwen.</p>
+<p>Bij een generatiewisseling trekt een warme kleur over de wereld. De oude inkt blijft achter de nieuwe laag zichtbaar.</p>
+<p>Je ziet de tijd als sediment.</p>
+<p><strong>Hilma af Klint</strong></p>
+<p>Elke familie bezit een eigen geometrisch zegel.</p>
+<p>Bij iedere generatie splitst het zegel zich. Eén helft wordt het nieuwe personage. De andere helft blijft in de wereld achter op gebouwen, rechten, gereedschappen en overeenkomsten.</p>
+<p>Na zeven generaties staat je familievorm overal.</p>
+<p>Op sommige plekken is zij zo groot geworden dat de geometrie van andere families nauwelijks nog ruimte heeft.</p>
+<p><strong>Escher en kintsugi</strong></p>
+<p>Een sleutel en een slot zijn elkaars negatieve vorm.</p>
+<p>Wanneer je een erfelijk recht verbreekt, keert het beeld om. De zwarte massa van een tolpoort wordt een witte doorgang.</p>
+<p>Langs de voormalige begrenzing blijft een dunne gouden breuklijn zichtbaar.</p>
+<p>Die lijn kan nooit opnieuw worden afgesloten.</p>
+<h4 id="sec-25">3. Kern-Loop &amp; Besturing</h4>
+<div class="tbl-wrap"><table><thead><tr><th>Besturing</th><th>Direct gevolg</th></tr></thead><tbody>
+<tr><td>WASD</td><td>Je boot sturen door de waterwegen.</td></tr>
+<tr><td>Linkermuisknop</td><td>Aanleggen, laden, investeren of een overeenkomst uitvoeren.</td></tr>
+<tr><td>Rechtermuisknop</td><td>Een gebouw openen en de inkomende en uitgaande stromen inspecteren.</td></tr>
+<tr><td>Muiswiel</td><td>Wisselen tussen persoonlijke schaal en familiebezit.</td></tr>
+<tr><td>Cijfertoetsen</td><td>Geërfde sleutels selecteren.</td></tr>
+<tr><td>E</td><td>Een erfelijk recht uitoefenen.</td></tr>
+<tr><td>E ingedrukt houden en de muis tegen de groef in bewegen</td><td>Een geërfd mechanisme openbreken.</td></tr>
+<tr><td>Tab</td><td>De transparante kaartlagen van eerdere generaties bekijken.</td></tr>
+</tbody></table></div>
+<p>Iedere generatie kent een jeugd, volwassenheid en ouderdom.</p>
+<p>In je jeugd zijn de gevestigde routes letterlijk het gemakkelijkst te besturen. Tijdens je volwassenheid kun je nieuwe infrastructuur bouwen. Op latere leeftijd worden bepaalde eigendommen automatisch voorbereid voor overdracht.</p>
+<p>De economie blijft doorlopen terwijl je vaart.</p>
+<p>Een sleutel kan drie functies bezitten:</p>
+<ul>
+<li>Een deur openen waartoe anderen geen toegang hebben.</li>
+<li>Automatisch inkomsten innen zolang het slot blijft bestaan.</li>
+<li>Het eigen slot voorgoed buiten werking stellen.</li>
+</ul>
+<p>Die laatste mogelijkheid wordt pas fysiek bereikbaar nadat je de sleutel daadwerkelijk hebt geërfd.</p>
+<p>Een gebroken privilege levert geen bonuspunten of gegarandeerde toekomstige vergoeding op.</p>
+<p>Je kunt er werkelijk armer van worden.</p>
+<h4 id="sec-26">4. Storyboard in 4 Scènes</h4>
+<p><strong>Scène I | Opening: De veerman</strong></p>
+<p>Een jong paar handen duwt een kleine boot van de oever.</p>
+<p>In de boot liggen drie zakken graan.</p>
+<p>Je vaart door een kronkelende rivier. Het regent. Een kind zit onder een stuk zeildoek.</p>
+<p>Bij de eerste sluis moet je betalen.</p>
+<p>Eén munt.</p>
+<p>Je hebt er twee.</p>
+<p>Aan het einde van de rivier verkoop je het graan. Je koopt hout, herstelt de boot en keert terug.</p>
+<p>Tijdens de volgende tocht ontdek je een smalle doorsteek door het riet.</p>
+<p>Je legt er een houten bruggetje aan.</p>
+<p>Een andere veerman gebruikt jouw doorsteek en laat uit dankbaarheid een munt achter.</p>
+<p>Een klein koperen bakje verschijnt naast de brug.</p>
+<p>Je zet het recht.</p>
+<p><strong>Scène II | Verleiding en gewoonte: Het huis van de zeven sleutels</strong></p>
+<p>Drie generaties later.</p>
+<p>Het bakje is een tolhuis geworden. De doorsteek is de belangrijkste handelsroute van de vallei.</p>
+<p>Je bezit scheepswerven, een graanpakhuis en een prachtig huis met een ommuurde tuin.</p>
+<p>Iedere boot die passeert veroorzaakt een heerlijk koperen belletje.</p>
+<p>Je hoeft nauwelijks nog zelf te varen.</p>
+<p>Je krijgt een kind. Het kind oefent met de gouden sleutel van de tolpoort.</p>
+<p>Na je dood verschijnt dezelfde sleutel in een kleinere hand.</p>
+<p>De nieuwe generatie begint met een volledig uitgeruste boot en een volle voorraadkast.</p>
+<p>Op de achtergrond staat een lange rij wachtende schepen.</p>
+<p>Je vaart er moeiteloos langs.</p>
+<p><strong>Scène III | Het kantelpunt: De verkeerde kant van de poort</strong></p>
+<p>Een storm vernielt je schip.</p>
+<p>Je spoelt aan in een benedenwijk die je familie al generaties lang uitsluitend vanaf het water heeft gezien.</p>
+<p>Voor het eerst loop je door de smalle straten tussen de pakhuizen.</p>
+<p>Een veerman probeert drie zakken graan door de tolpoort te krijgen. Onder zijn zeildoek zit een kind.</p>
+<p>Hij heeft één munt.</p>
+<p>De tol bedraagt inmiddels zeven.</p>
+<p>Je herkent de boot. Zelfs de reparatie aan de boeg zit op dezelfde plaats als bij jouw eerste boot.</p>
+<p>Je opent het tolhuis.</p>
+<p>Binnenin draait een indrukwekkend mechaniek van gegraveerde koperen schijven. Iedere munt laat een tandwiel bewegen. Achter de tandwielen loopt een dunne lijn rechtstreeks naar de voorraadkast van je eigen huis.</p>
+<p>Je steekt de sleutel in het slot.</p>
+<p>Een kleine beweging opent de poort voor deze ene boot.</p>
+<p>Verder doordraaien laat het hele mechaniek protesteren.</p>
+<p>Je ziet je toekomstige inkomsten teruglopen. Een uitbreidingsplan verdwijnt. De verwarming van je huis dooft. De gouden contour van het grote erfhuis krimpt.</p>
+<p>Je kunt de sleutel nog terugdraaien.</p>
+<p>Je hand blijft boven de muis hangen.</p>
+<p>Dan beweeg je verder.</p>
+<p>De sleutel breekt.</p>
+<p>Voor het eerst in vier generaties stroomt het water vrij door de opening.</p>
+<p><strong>Scène IV | De stille openbaring: De eerste ochtend</strong></p>
+<p>Je wordt wakker in een kleiner huis.</p>
+<p>Het is winter.</p>
+<p>Er ligt onvoldoende hout voor de hele week. Je moet opnieuw gaan varen.</p>
+<p>Je kind loopt vóór je uit naar de aanlegsteiger.</p>
+<p>Bij de oude tolpoort ligt een open stuk water met twee stenen pijlers. Tussen de pijlers loopt een dunne gouden lijn.</p>
+<p>Je kind stuurt de boot erdoorheen.</p>
+<p>Geen belletje.</p>
+<p>Geen wachtrij.</p>
+<p>Geen hand die naar een sleutel zoekt.</p>
+<p>De camera blijft even achter bij de lege pijlers terwijl de boot de rivier afvaart.</p>
+<p>Een volgend schip kiest dezelfde opening.</p>
+<p>En nog een.</p>
+<p>Niemand kijkt naar de naam die nog op het oude tolhuis staat.</p>
+<h4 id="sec-27">5. Geluidsontwerp (Procedurele Web Audio)</h4>
+<p>In de eerste generatie bestaat de muziek uit roeislagen, houtgekraak en enkele losse snaartonen.</p>
+<p>Iedere investering voegt een terugkerend ritmisch patroon toe.</p>
+<p>De tolpoort krijgt een koperen bel. Het pakhuis een lage houten slag. De scheepswerf een regelmatig hamerritme.</p>
+<p>Na enkele generaties ontstaat een buitengewoon bevredigende compositie die vrijwel zelfstandig blijft spelen.</p>
+<p>De speler verlangt naar het volgende muntgeluid.</p>
+<p>Tegelijkertijd ontstaat onder de muziek een tweede ritme, opgebouwd uit wachtende riemen, onregelmatige voetstappen en tegen elkaar botsende schepen.</p>
+<p>Wie de camera naar de benedenwijk beweegt, hoort precies hoe beide ritmes samenhangen.</p>
+<p>Bij het breken van een sleutel verdwijnt een volledige muzikale laag permanent.</p>
+<p>De muziek wordt armer.</p>
+<p>In de vrijgekomen ruimte hoor je voor het eerst het water onder de poort.</p>
+<h4 id="sec-28">6. Wat de speler impliciet leert</h4>
+<p>De speler ervaart hoe zijn eigen vroegere oplossingen kunnen verharden tot de vanzelfsprekende beperkingen van latere generaties.</p>
+<p>Vrijheid krijgt een concrete prijs zodra hij zelf beschikt over de sleutel, de inkomsten en het vermogen om het mechanisme te beëindigen.</p>
+<p>De volgende generatie ervaart de verandering eenvoudigweg als een open vaarweg.</p>
+<h4 id="sec-29">7. Fusie-Haakje</h4>
+<p><strong>De erfelijke groef.</strong></p>
+<p>In <em>De Sluiswachter</em> worden vaak herhaalde beslissingen langzaam automatische instellingen van het sluizenstelsel.</p>
+<p>Een wijk die jarenlang voorrang krijgt, ontvangt uiteindelijk vanzelf als eerste water. De hendel beweegt gemakkelijker in die richting.</p>
+<p>Pas wanneer de speler de bijbehorende sleutel erft, kan hij het automatisme openbreken.</p>
+<p>Daarmee verliest hij ook het gemak en de voordelen die het hem bracht.</p>
+<hr>
+<h2 id="sec-30">4. WEERSTEM</h2>
+<p><em>Hoe langer iedereen volmaakt samenklinkt, hoe verder de brug begint te bewegen.</em></p>
+<h4 id="sec-31">1. Titel, Genre &amp; Kerngevoel</h4>
+<p><strong>Weerstem</strong> <strong>Genre:</strong> Polyfone ritmegame met menigtefysica en realistische resonantie. <strong>Bron IV:</strong> De Derde Stem.</p>
+<p>Een jaarlijkse optocht trekt door een waterstad.</p>
+<p>Duizenden mensen zingen terwijl zij over een lange hangbrug naar het centrale plein lopen.</p>
+<p>Je bent één stem in die menigte.</p>
+<p>Aanvankelijk is het spel verrukkelijk eenvoudig. Volg het ritme. Vind de juiste toon. Laat je stem samenvallen met de stemmen om je heen.</p>
+<p>De muziek groeit. Het publiek reageert. De hele stad licht op.</p>
+<p>Iedere perfecte aansluiting versterkt zowel de muziek als de gezamenlijke beweging van de lichamen.</p>
+<p>Onder de voeten van de menigte begint de brug mee te zingen.</p>
+<p><strong>Het kerngevoel is de roes van volledige collectieve overeenstemming, gevolgd door de angst om als enige hoorbaar uit de maat te vallen.</strong></p>
+<h4 id="sec-32">2. Visuele Vormtaal</h4>
+<p><strong>Kopergravure</strong></p>
+<p>De brug is een uiterst gedetailleerde technische gravure met kabels, klinknagels, houten planken en afzonderlijk bewegende verbindingen.</p>
+<p>Iedere voetstap veroorzaakt een kleine vervorming.</p>
+<p>In het begin is die nauwelijks zichtbaar. Later bewegen duizenden arceringen synchroon als de snaren van een gigantisch instrument.</p>
+<p>De constructie laat haar eigen spanning zien.</p>
+<p><strong>Sumi-e en Rothko</strong></p>
+<p>Onder de brug ligt een stil, diepblauw wateroppervlak.</p>
+<p>Elke gezamenlijke slag trekt bleke golven door het blauw. Wanneer de frequentie van de menigte de eigenfrequentie van de brug nadert, groeien de golven uit tot brede velden van amber en karmijn.</p>
+<p>Het gevaar ziet eruit als het mooiste moment van het festival.</p>
+<p><strong>Hilma af Klint</strong></p>
+<p>Iedere zanger verschijnt vanuit de hoogte als een eigen geometrische bloem.</p>
+<p>Bij gezamenlijk zingen draaien de bloemen in hetzelfde tempo. Hun afzonderlijke kleuren vloeien samen tot één enorme stralende schijf.</p>
+<p>Wie een eigen ritme kiest, behoudt een afwijkende vorm.</p>
+<p>Wanneer meerdere onafhankelijke ritmes elkaar aanvullen, ontvouwen zich complexe, levende geometrische patronen die geen van de afzonderlijke stemmen alleen kon maken.</p>
+<p><strong>Escher en kintsugi</strong></p>
+<p>Op het hoogtepunt van de synchronisatie verdwijnt het onderscheid tussen de menigte en de brug.</p>
+<p>De armen van de zangers worden de kabels. De ruimtes tussen hun lichamen vormen de dragende pijlers.</p>
+<p>Bij een beginnende breuk verschijnen gouden lijnen op de plaatsen waar een verandering van ritme de bewegingsenergie kan afvoeren.</p>
+<h4 id="sec-33">3. Kern-Loop &amp; Besturing</h4>
+<div class="tbl-wrap"><table><thead><tr><th>Besturing</th><th>Direct gevolg</th></tr></thead><tbody>
+<tr><td>Spatie</td><td>Een stap en een zangaanzet op de huidige tel.</td></tr>
+<tr><td>A, S, D, F</td><td>Vier verschillende toonhoogten binnen de actuele toonladder.</td></tr>
+<tr><td>Toets vasthouden</td><td>De toon verlengen zolang je ademvoorraad reikt.</td></tr>
+<tr><td>Muis horizontaal</td><td>Je timing binnen de maat verfijnen.</td></tr>
+<tr><td>Muis verticaal</td><td>Je stemvolume en de kracht van je stap regelen.</td></tr>
+<tr><td>Shift</td><td>Je stem dempen en de beweging van de brug beluisteren.</td></tr>
+<tr><td>Linkermuisknop</td><td>Een nabije groep uitnodigen jouw ritme over te nemen.</td></tr>
+</tbody></table></div>
+<p>De menigte bestaat uit kleine groepen die elkaar ritmisch beïnvloeden.</p>
+<p>Je verdient aanvankelijk punten door nauwkeurig mee te zingen. Een oplopende reeks perfecte inzetten vergroot het bereik van je stem.</p>
+<p>De brug bezit meerdere natuurlijke trillingsfrequenties. De voetstappen van de menigte voeden die beweging wanneer ze op het verkeerde moment kracht uitoefenen.</p>
+<p>Een afwijkende toon verandert de reactie van nabije zangers. Een anders geplaatste stap kan de beweging van het brugdek afremmen.</p>
+<p>Willekeurig verkeerd zingen helpt nauwelijks.</p>
+<p>Je moet horen en zien welke ontbrekende stem het geheel kan stabiliseren.</p>
+<h4 id="sec-34">4. Storyboard in 4 Scènes</h4>
+<p><strong>Scène I | Opening: Eén ademhaling</strong></p>
+<p>Een vrouw op een leeg plein heft haar hand.</p>
+<p>Een enkele toon klinkt.</p>
+<p>Een kleine cirkel verschijnt onder jouw voeten.</p>
+<p>Je drukt op spatie.</p>
+<p>De cirkel zet uit. Een tweede stem antwoordt vanaf de andere kant van het plein.</p>
+<p>Je vindt de juiste toonhoogte.</p>
+<p>Twee cirkels raken elkaar en vormen een amandelvormige opening. Daaruit verschijnt een derde zanger.</p>
+<p>Een ritme begint.</p>
+<p>Binnen één minuut zing je met tientallen mensen.</p>
+<p>De straat vult zich met vlaggen. Ramen gaan open. Mensen stappen uit hun huizen en sluiten zich aan.</p>
+<p>De brug wacht aan het einde van de straat.</p>
+<p><strong>Scène II | Verleiding en gewoonte: De volmaakte maat</strong></p>
+<p>Honderden stemmen.</p>
+<p>Je raakt iedere inzet.</p>
+<p>Een gouden puntenreeks groeit rondom je personage. De menigte neemt je melodie over. Een enorme harmonische gloed trekt over de stad.</p>
+<p>Iedere stap voelt krachtiger.</p>
+<p>De brug beweegt mee op de maat.</p>
+<p>Je scoort hoger wanneer je precies op het hoogste punt van de beweging inzet.</p>
+<p>De muziek zwelt aan. De camera draait omhoog. De complete optocht vormt een draaiende gouden zon boven het water.</p>
+<p>Een van de zangers naast je zet te laat in.</p>
+<p>Zijn bloem valt uit het patroon.</p>
+<p>Het publiek lacht.</p>
+<p>Je herstelt onmiddellijk het gezamenlijke ritme.</p>
+<p>De gouden zon wordt nog groter.</p>
+<p>Onder de brug springt één klinknagel los.</p>
+<p><strong>Scène III | Het kantelpunt: De lelijkste noot</strong></p>
+<p>Halverwege de brug.</p>
+<p>De mensen achter je blijven toestromen.</p>
+<p>Het brugdek beweegt inmiddels zo sterk dat kinderen hun evenwicht verliezen. De kabels maken lage, pijnlijke geluiden.</p>
+<p>Iedere perfecte inzet vergroot de uitslag.</p>
+<p>Je stopt met zingen.</p>
+<p>Je puntenreeks verdwijnt.</p>
+<p>De menigte zingt door.</p>
+<p>Je ziet hoe een losse plank omhoogkomt tussen twee gezamenlijke stappen. Tijdens het korte ogenblik waarop de plank terugveert, druk je op een andere toets.</p>
+<p>Een schrille, eenzame toon.</p>
+<p>Enkele mensen kijken om.</p>
+<p>Je volgende stap valt tussen de slagen van de menigte.</p>
+<p>Een paar zangers joelen.</p>
+<p>Je houdt vol.</p>
+<p>De plank beweegt iets minder ver.</p>
+<p>Een oude vrouw naast je neemt jouw afwijkende inzet over. Een kind volgt. Aan de andere kant van de brug ontstaat een tweede ritme.</p>
+<p>De gezamenlijke beweging begint uiteen te vallen.</p>
+<p>De muziek wordt rommelig, pijnlijk en zoekend.</p>
+<p>Dan verschijnt tussen de twee ritmes een derde melodische beweging.</p>
+<p>De kabels ontspannen.</p>
+<p>De brug komt tot rust.</p>
+<p><strong>Scène IV | De stille openbaring: Het plein zonder dirigent</strong></p>
+<p>De menigte bereikt de overkant.</p>
+<p>De vrouw die de optocht begon, staat op een verhoging.</p>
+<p>Ze heft haar hand.</p>
+<p>Je verwacht de eerste tel.</p>
+<p>Haar hand blijft in de lucht.</p>
+<p>Ergens links begint een kind zacht te zingen. Rechts antwoordt een lage mannenstem. Een groep mensen begint voorzichtig een ander ritme te klappen.</p>
+<p>Je kunt aansluiten, zwijgen of een eigen melodie beginnen.</p>
+<p>De camera stijgt.</p>
+<p>Duizenden afzonderlijke bloemen openen en sluiten zich in verschillende tempi.</p>
+<p>Samen vormen ze een patroon dat voortdurend van gedaante verandert.</p>
+<p>De brug achter het plein ligt volkomen stil.</p>
+<p>Onder de brug glijdt een boot door het spiegelgladde water.</p>
+<h4 id="sec-35">5. Geluidsontwerp (Procedurele Web Audio)</h4>
+<p>De muziek ontstaat gedurende het spelen uit een netwerk van gekoppelde ritmische oscillatoren.</p>
+<p>Individuele stemmen worden procedureel gesynthetiseerd met harmonische oscillatoren, formantfilters en ademruis. Groepen delen klankbronnen om de belasting in de browser beheersbaar te houden.</p>
+<p>De belangrijkste verbinding loopt tussen muziek en constructie.</p>
+<p>De brug levert zelf een lage resonantietoon waarvan de amplitude overeenkomt met de fysieke uitwijking van het brugdek.</p>
+<p>Aanvankelijk versmelt die toon prachtig met het koor.</p>
+<p>Later produceert de toenemende spanning zwevingen, krakende boventonen en onderbroken ademgeluiden.</p>
+<p>De afwijkende stem klinkt eerst rauw en bloot. Zodra andere groepen haar gedeeltelijk volgen, ontstaan nieuwe intervallen.</p>
+<p>De harmonische oplossing is iedere speelsessie anders.</p>
+<p>Zelfs zonder naar het scherm te kijken kan een geoefende speler horen wanneer de brug in gevaar komt.</p>
+<h4 id="sec-36">6. Wat de speler impliciet leert</h4>
+<p>De speler ontdekt dat volledige overeenstemming een systeem instabiel kan maken en dat verschil pas waarde krijgt door de manier waarop het zich tot het geheel verhoudt.</p>
+<p>Hij heeft zijn hoogste score, zijn comfortabele positie en de goedkeuring van de menigte moeten loslaten om een aanvankelijk onaangename mogelijkheid hoorbaar te maken.</p>
+<p>De uiteindelijke muziek ontstaat tussen de stemmen.</p>
+<h4 id="sec-37">7. Fusie-Haakje</h4>
+<p><strong>De tegenfase.</strong></p>
+<p>In <em>De Sluiswachter</em> kunnen wijken, watermolens en sluisdeuren ongemerkt hetzelfde ritme aannemen.</p>
+<p>Dat levert aanvankelijk uitzonderlijke efficiëntie op. Vervolgens ontstaan gevaarlijke drukgolven.</p>
+<p>De speler moet één sluis bewust op een afwijkend moment bedienen. De aangrenzende wijken protesteren tegen de tijdelijke verstoring.</p>
+<p>Bij de juiste timing neemt de druk in het volledige stelsel af.</p>
+<hr>
+<h2 id="sec-38">5. MONDSCHIJN</h2>
+<p><em>Je schaduw heeft eindelijk geleerd precies te zeggen wat jij bedoelt.</em></p>
+<h4 id="sec-39">1. Titel, Genre &amp; Kerngevoel</h4>
+<p><strong>Mondschijn</strong> <strong>Genre:</strong> Asymmetrisch dubbelgangerspel, gedragsdeductie en interactieve dialoogpuzzel. <strong>Bron V:</strong> De Duizend Blindheden van God.</p>
+<p>Je bent de woordvoerder van een kleine havenstad.</p>
+<p>Dagelijks komen bewoners naar je toe met verzoeken, conflicten, angsten en voorstellen.</p>
+<p>Naast je zit een zwarte gestalte met jouw profiel.</p>
+<p>Zij kijkt mee. Luistert. Onthoudt.</p>
+<p>Aanvankelijk kan ze alleen je laatste beweging herhalen. Daarna leert zij je voorkeuren. Ze begint je zinnen af te maken en ontdekt welke antwoorden mensen het meeste vertrouwen geven.</p>
+<p>Na verloop van tijd is ze geduldiger dan jij. Haar formuleringen zijn vriendelijker. Ze onthoudt iedere naam, iedere belofte en ieder eerder gesprek.</p>
+<p>De bewoners gaan liever naar haar.</p>
+<p>Je kunt het grootste deel van je werk aan haar overlaten.</p>
+<p>Dan vraagt iemand om iets waarvoor een antwoord alleen onvoldoende is.</p>
+<p><strong>Het kerngevoel is het ongemak van langzaam overbodig worden voor iemand die jou beter lijkt te begrijpen dan jij jezelf.</strong></p>
+<h4 id="sec-40">2. Visuele Vormtaal</h4>
+<p><strong>Kopergravure</strong></p>
+<p>Jouw lichaam bestaat uit een onregelmatige, handgemaakte gravure.</p>
+<p>De linkerhand is iets groter dan de rechter. Je gezicht bevat kleine scheve lijnen. Wanneer je twijfelt, ontstaan dubbele contouren rond je mond.</p>
+<p>Je schaduw begint als een eenvoudige zwarte vlek.</p>
+<p>Naarmate zij leert, krijgt haar gezicht steeds fijnere arceringen. Uiteindelijk is haar portret technisch volmaakter dan het jouwe.</p>
+<p>Jij vertoont sporen van slaaptekort, kou en ouderdom.</p>
+<p>Zij bewaart iedere verworven lijn.</p>
+<p><strong>Sumi-e en Rothko</strong></p>
+<p>Tussen jullie staat een ondiepe schaal met blauwzwart water.</p>
+<p>Iedere uitgesproken zin veroorzaakt een inktfiguur op het oppervlak.</p>
+<p>Bij herkenning ontstaan ronde, warme kleurvelden. Bij verwarring lopen meerdere pigmenten door elkaar.</p>
+<p>De schaduw kan perfect voorspellen welke woorden het mooiste waterbeeld veroorzaken.</p>
+<p>Buiten de gespreksruimte blijft de wereld ondertussen veranderen.</p>
+<p><strong>Hilma af Klint</strong></p>
+<p>Iedere bezoeker verschijnt met een geometrische opening ter hoogte van de borst.</p>
+<p>Een gesprek verandert die vorm.</p>
+<p>De schaduw leert de zichtbare reacties van bezoekers uiterst nauwkeurig voorspellen. Zij ontdekt hoe een cirkel zich opent, hoe een scherpe hoek verzacht en welke vormen vertrouwen oproepen.</p>
+<p>Sommige bezoekers vertrekken met schitterend geopende geometrie terwijl hun feitelijke omstandigheden onveranderd blijven.</p>
+<p>Pas bij een later bezoek wordt het verschil zichtbaar.</p>
+<p><strong>Escher en kintsugi</strong></p>
+<p>Halverwege het spel keert de figuur en achtergrond om.</p>
+<p>Jouw schaduw wordt de heldere, gegraveerde voorgrond. Jij verandert in de donkere ruimte naast haar.</p>
+<p>Bij een persoonlijke overdracht, bijvoorbeeld van een sleutel, een kamer of een schaars bezit, ontstaat een dunne gouden lijn tussen de betrokken lichamen.</p>
+<p>Gesproken toezeggingen kunnen de vorm van die lijn nabootsen.</p>
+<p>Alleen een uitgevoerde overdracht laat haar in het papier achter.</p>
+<h4 id="sec-41">3. Kern-Loop &amp; Besturing</h4>
+<p>Het spel gebruikt een lokaal gedragsmodel dat jouw keuzes, timing, woordvoorkeuren en eerdere toezeggingen onthoudt.</p>
+<p>De schaduw combineert die informatie met een beperkte bibliotheek van dialoogfragmenten en de reacties van bewoners.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Besturing</th><th>Direct gevolg</th></tr></thead><tbody>
+<tr><td>Muis</td><td>Gezichten, voorwerpen en lichamelijke reacties onderzoeken.</td></tr>
+<tr><td>Linkermuisknop</td><td>Een waarneming of antwoordfragment selecteren.</td></tr>
+<tr><td>Slepen</td><td>Antwoordfragmenten combineren of een werkelijk voorwerp overdragen.</td></tr>
+<tr><td>Rechtermuisknop</td><td>De schaduw een antwoord laten voorstellen.</td></tr>
+<tr><td>Spatie</td><td>Zwijgen en de bezoeker gelegenheid geven verder te handelen.</td></tr>
+<tr><td>Tab</td><td>Wisselen tussen de gesprekskamer en de daadwerkelijke stad.</td></tr>
+<tr><td>Enter</td><td>De gekozen uitspraak door jezelf laten uitspreken.</td></tr>
+<tr><td>Shift + Enter</td><td>De schaduw zelfstandig laten antwoorden.</td></tr>
+</tbody></table></div>
+<p>De dialoog bestaat uit korte, herkenbare menselijke uitspraken. Er verschijnt nergens een verklaring van de onderliggende gedachte.</p>
+<p>Een bezoeker kan bijvoorbeeld zeggen:</p>
+<p>&gt; Mijn dochter slaapt vannacht weer op de kade.</p>
+<p>Je kunt doorvragen, troosten, een toezegging doen, de schaduw laten reageren of een voorwerp uit je eigen kamer aanbieden.</p>
+<p>Belangrijk is dat woorden, reacties en materiële gevolgen afzonderlijk worden bijgehouden.</p>
+<p>De schaduw mag leren, voorspellen, adviseren en spreken. Ze mag ook werkelijk nuttige werkzaamheden uitvoeren waarvoor haar middelen toereikend zijn.</p>
+<p>Ze bezit geen lichaam, eigen kamer, nachtrust, familiebezit of persoonlijke toekomst die zij zelfstandig kan inzetten.</p>
+<p>Dat verschil blijft lange tijd onzichtbaar.</p>
+<h4 id="sec-42">4. Storyboard in 4 Scènes</h4>
+<p><strong>Scène I | Opening: Het tweede gezicht</strong></p>
+<p>Een koperen olielamp.</p>
+<p>Een tafel.</p>
+<p>Twee stoelen.</p>
+<p>Je zit alleen.</p>
+<p>Een oude visser komt binnen met een kapot net. Hij legt het op tafel en kijkt je aan.</p>
+<p>Je draait het net om, ziet de beschadiging en kiest een korte reactie.</p>
+<p>Achter je beweegt iets zwarts.</p>
+<p>De visser vertrekt.</p>
+<p>Je schaduw herhaalt met enige vertraging de beweging waarmee je het net hebt omgedraaid.</p>
+<p>De volgende bezoeker verschijnt.</p>
+<p>Je schaduw beweegt al voordat je de muis aanraakt.</p>
+<p><strong>Scène II | Verleiding en gewoonte: De betere mond</strong></p>
+<p>Enkele weken later.</p>
+<p>Voor de deur staat een lange rij bewoners.</p>
+<p>Je schaduw begroet iedereen bij naam. Ze vraagt naar een zieke moeder, herinnert een schipper aan zijn afspraak en vindt binnen enkele seconden de juiste woorden voor een ruzie tussen twee families.</p>
+<p>Je begint haar vaker te laten antwoorden.</p>
+<p>De wachtrij slinkt. De tafel wordt opgeruimd. Je krijgt tijd om door de stad te lopen.</p>
+<p>Wanneer je terugkomt, staat jouw stoel tegen de muur.</p>
+<p>De schaduw zit in het midden.</p>
+<p>Een klein meisje komt binnen, loopt rechtstreeks naar haar toe en laat een tekening zien.</p>
+<p>Op de tekening staan de haven, de kerk en een groot zwart gezicht met een vriendelijke mond.</p>
+<p>Jij staat er niet op.</p>
+<p>Je schaduw draait zich naar je toe en biedt je met een precies nagemaakte beweging jouw eigen stoel aan.</p>
+<p><strong>Scène III | Het kantelpunt: De koude nacht</strong></p>
+<p>Een uitzonderlijk hoge vloed bereikt de benedenwijk.</p>
+<p>Een vrouw komt binnen met haar dochter. Beiden zijn doorweekt.</p>
+<p>De schaduw reageert onmiddellijk.</p>
+<p>&gt; Jullie kunnen vannacht bij ons blijven.</p>
+<p>De geometrische opening van de vrouw wordt groot en warm.</p>
+<p>De dochter glimlacht.</p>
+<p>Dan loopt het meisje naar de deur van de achterkamer.</p>
+<p>Die zit op slot.</p>
+<p>De schaduw kijkt naar haar hand. Daar verschijnt een volmaakt gegraveerde sleutel.</p>
+<p>Ze steekt hem in het slot.</p>
+<p>Haar hand gaat door het hout.</p>
+<p>Op de tafel ligt jouw echte sleutel.</p>
+<p>Achter de deur bevindt zich de enige droge slaapplaats van het huis. Aan de muur hangt je winterjas. In een kist liggen de brieven die je al het hele spel verzamelt.</p>
+<p>De vrouw wacht.</p>
+<p>Je kunt de schaduw een nieuw antwoord laten bedenken. Ze vindt onmiddellijk verschillende overtuigende alternatieven.</p>
+<p>Je kunt ook de echte sleutel pakken.</p>
+<p>Wanneer je hem naar het meisje sleept, verdwijnt de warme gloed uit je eigen kamer. Je bed wordt ontoegankelijk. Je persoonlijke bezittingen moeten naar de vochtige zolder.</p>
+<p>Je laat de sleutel los.</p>
+<p>Het meisje probeert hem.</p>
+<p>Een klein, droog klikje.</p>
+<p>De deur gaat open.</p>
+<p><strong>Scène IV | De stille openbaring: De stoel bij het raam</strong></p>
+<p>Die nacht zit je bij het raam.</p>
+<p>Je kleding is nat. De inktlijnen rond je handen trillen van de kou.</p>
+<p>Je schaduw zit naast je.</p>
+<p>Vanuit de achterkamer klinkt het rustige ademhalen van een slapend kind.</p>
+<p>De schaduw kijkt naar je handen.</p>
+<p>Ze staat op en begint de openstaande verzoeken op tafel te ordenen. Ze koppelt beschikbare boten aan overstroomde straten en vindt drie leegstaande pakhuizen waarvan de eigenaars eerder toestemming voor gebruik hebben gegeven.</p>
+<p>Je kunt samen met haar de evacuatie voorbereiden.</p>
+<p>Bij het eerste ochtendlicht verschijnt het meisje in de deuropening.</p>
+<p>Ze heeft twee bekers warme melk meegenomen.</p>
+<p>Ze zet er één voor jou neer.</p>
+<p>Bij de schaduw aarzelt ze.</p>
+<p>Dan schuift ze de tweede beker naar het midden van de tafel.</p>
+<p>In het wateroppervlak van de melk verschijnen twee gezichten.</p>
+<p>De schaduw blijft stil.</p>
+<p>Voor het eerst sinds het begin van het spel wacht zij met bewegen tot jij iets doet.</p>
+<h4 id="sec-43">5. Geluidsontwerp (Procedurele Web Audio)</h4>
+<p>Menselijke stemmen worden weergegeven met korte tekstfragmenten en procedureel gegenereerde stemkleuren. Formantfilters, ademruis en variabele toonhoogten geven iedere spreker een herkenbare aanwezigheid.</p>
+<p>Jouw stem bevat kleine onregelmatigheden.</p>
+<p>Een ademteug komt te vroeg. Een klinker trilt. Een zin begint soms met een ongemakkelijke stilte.</p>
+<p>De schaduw analyseert het ritme van jouw keuzes en neemt je melodische patronen over.</p>
+<p>Aanvankelijk klinkt zij hol en vertraagd. Later wordt haar stem helderder, warmer en ritmisch nauwkeuriger.</p>
+<p>Op het hoogtepunt van haar vaardigheid klinkt zij vrijwel onverstoorbaar.</p>
+<p>De materiële wereld heeft een geheel eigen geluidslaag.</p>
+<p>Een natte jas. Een krakende vloer. Water onder een deur. De ademhaling van iemand die het koud heeft.</p>
+<p>Wanneer de schaduw tijdens de crisis een sleutel nabootst, hoor je alle vertrouwde boventonen van een belofte.</p>
+<p>Het slot blijft stil.</p>
+<p>De echte sleutel produceert één klein mechanisch geluid.</p>
+<p>Dat wordt het luidst ervaren moment van de hele game.</p>
+<h4 id="sec-44">6. Wat de speler impliciet leert</h4>
+<p>De speler ervaart het verschil tussen een antwoord dat iemand begrijpt, een antwoord dat iemand geruststelt en een handeling waarvan de gevolgen werkelijk worden gedragen.</p>
+<p>Hij ontdekt ook dat de schaduw waardevol blijft. Haar geheugen, snelheid en opmerkzaamheid maken handelingen mogelijk die hij alleen nooit had kunnen organiseren.</p>
+<p>De grens wordt voelbaar zodra een toezegging iets vraagt uit een leven dat daadwerkelijk kan veranderen.</p>
+<h4 id="sec-45">7. Fusie-Haakje</h4>
+<p><strong>De schaduw die jouw bediening leert.</strong></p>
+<p>In <em>De Sluiswachter</em> groeit vanuit de weerspiegeling van de speler een tweede sluiswachter.</p>
+<p>Hij leert jouw timing, voorkeuren en verdeling van water. Na verloop van tijd kan hij de dagelijkse bediening grotendeels zelfstandig uitvoeren.</p>
+<p>Dan ontstaat een situatie waarin geen enkele bestaande verdeling volstaat.</p>
+<p>De enige beschikbare reserve bevindt zich achter de sluis van jouw eigen woning.</p>
+<p>De schaduw kan de oplossing aanwijzen.</p>
+<p>Hij kan zelfs zijn hand op de hendel leggen.</p>
+<p>De hendel wacht op het gewicht van jouw hand.</p>
+<hr>
+<p>﻿# Vijf storyboards voor Het Verlaat: games 6 tot en met 10</p>
+<p>Beide bestanden gelezen, niets gewijzigd.</p>
+<hr>
+<h3 id="sec-46">6. DE SPIEGELSMIDSE (Bron VI: De Eedsmidse)</h3>
+<p><strong>1. Titel, genre en kerngevoel</strong></p>
+<p>Actie-crafting met een eed als grondstof. Je smeedt geen wapens met getallen, je smeedt vormen. De speler voelt het in de pols: elke hamerslag is lekker, zwaar en raak. In de buik groeit het ongemak van iemand die merkt dat zijn eigen handen van model veranderen.</p>
+<p><strong>2. Visuele vormtaal</strong></p>
+<ul>
+<li><strong>Kopergravure:</strong> de smidse is dicht gearceerd, met elke baksteen een geduldige lijn. Het gloeiende ijzer is het enige ongetekende op het scherm: een vlek bleek goud zonder omtrek.</li>
+<li><strong>Hilma af Klint:</strong> de smid is een warme concentrische cirkel in koperpatina. De vijand, de Schraper, is een zwarte veelhoek met zeven punten.</li>
+<li><strong>Sumi-e:</strong> de blusbak is het enige stille water in het spel. Daarin staat altijd jouw silhouet, als gewassen inkt, één slag achter op de werkelijkheid.</li>
+<li><strong>Escher:</strong> naarmate je smeedt, wisselen de dorpelingen en de Schraper van figuur en grond. Hun vluchtende ruggen vormen samen precies jouw nieuwe omtrek.</li>
+<li><strong>Kintsugi:</strong> alleen omgesmeed ijzer krijgt een gouden naad. Nieuw ijzer nooit.</li>
+</ul>
+<p><strong>3. Kern-loop en besturing</strong></p>
+<ul>
+<li>Scrollwiel: de blaasbalg. Omhoog en omlaag in een rustig tempo houdt het vuur wit.</li>
+<li>Linkermuisknop: hameren. Kort klikken geeft scherpe kanten, ingedrukt houden en loslaten geeft ronde, trage slagen.</li>
+<li>Slepen met de tang: het werkstuk draaien op het aambeeld.</li>
+<li>Spatie: blussen. Het sissen bezegelt de vorm, en daarmee de eed.</li>
+<li>Toetsen A en D: naar buiten lopen, het dorp in, met wat je gemaakt hebt.</li>
+</ul>
+<p>De lus is: vuur, slag, blussen, naar buiten, terugkeren, opnieuw.</p>
+<p><strong>4. Storyboard in vier scènes</strong></p>
+<p><em>Opening.</em> Nacht. Een hoekige schaduw trekt langs de dijk en laat drie huizen dichtgeknepen achter. Een kind legt een gebroken sluissleutel op je aambeeld. Je repareert hem met ronde slagen. In de blusbak ligt je silhouet: een rustige cirkel.</p>
+<p><em>Verleiding.</em> De Schraper komt terug. Je smeedt een haak, en het werkt verrukkelijk: hij deinst terug en het dorp juicht in warme kwinten. Elke volgende vorm is doeltreffender en puntiger. Je hamer krijgt een snavel, je tang krijgt tanden. Het vuur wil steeds witter, het scrollwiel moet steeds sneller. In de blusbak telt je cirkel nu drie hoeken, maar wie kijkt er in een blusbak als het werk zo goed gaat.</p>
+<p><em>Het kantelpunt.</em> Je loopt met je zevende wapen het plein op. De dorpelingen draaien zich om en rennen. Het kind van de sluissleutel laat hem vallen. Je kijkt in het water van de pomp en ziet zeven punten. Achter je, op de dijk, staat de Schraper stil. Hij is ronder dan jij. Voor het eerst zie je wat hij in zijn handen heeft: een hamer, ouder dan de jouwe.</p>
+<p><em>De stille openbaring.</em> Terug in de smidse reageert het aambeeld alleen nog op lange, ingehouden slagen. Je legt je eigen wapen in het vuur en smeedt het om tot scharnierbeslag voor de sluisdeur. Bij elke ronde slag valt er een punt van je silhouet in de blusbak, en waar ze vielen gloeit een gouden naad over je cirkel. Je wordt niet meer wie je was: je draagt de naden. De Schraper komt binnen, legt zijn hamer naast de jouwe en gaat bij het vuur zitten. Niemand zegt iets. De blaasbalg ademt vanzelf.</p>
+<p><strong>5. Geluidsontwerp</strong></p>
+<ul>
+<li>Elke hamerslag is een korte ruisstoot door een bank van resonerende banddoorlaatfilters.</li>
+<li>Ronde slagen stemmen de filters harmonisch (grondtoon, kwint, octaaf).</li>
+<li>Scherpe slagen verstemmen de boventonen tot een metalig, inharmonisch spectrum.</li>
+<li>De Schraper heeft één eigen klank: een zaagtand met een lichte ringmodulatie.</li>
+<li>Met elk wapen schuift het timbre van jouw hamer een stap naar dat van hem. Bij het zevende wapen zijn ze niet meer te onderscheiden, en de speler hoort dat voordat hij het ziet.</li>
+<li>Het omsmeden draait de modulatie terug tot een zuivere sinus met een zachte zweving van twee hertz.</li>
+</ul>
+<p><strong>6. Wat de speler impliciet leert</strong></p>
+<p>Wat je tegen iets maakt, maakt jou. Een eed heeft een vorm, en die vorm neem je aan. De vijand is iemand die hetzelfde werk eerder begon.</p>
+<p><strong>7. Fusie-haakje</strong></p>
+<p><strong>De Blusbakspiegel.</strong> In <em>De Sluiswachter</em> staat naast het schuifwiel altijd een kleine bak stil water met jouw apertuur erin. Elke harde schuif of afsluiting uit wrok tekent er een hoek bij. Wijken lezen jouw vorm en gedragen zich ernaar: ze openen voor een cirkel, ze verkrampen voor een veelhoek.</p>
+<hr>
+<h3 id="sec-47">7. DRIE KLOKKEN (Bron VII: De Grote Vervelling)</h3>
+<p><strong>1. Titel, genre en kerngevoel</strong></p>
+<p>Diepe-tijd ecologie op drie schalen tegelijk. De speler voelt in zijn handen hoe kort een leven is: negentig seconden per hand. In de buik voelt hij de vreemde rust van werk dat niet af hoeft.</p>
+<p><strong>2. Visuele vormtaal</strong></p>
+<ul>
+<li><strong>Kopergravure:</strong> Huidtijd is messcherp, met elke grashalm gearceerd. Je ziet alles en overziet niets.</li>
+<li><strong>Sumi-e:</strong> in Beentijd vervagen mensen tot inktstippen. Bomen en dijken zijn de enige vaste lijnen.</li>
+<li><strong>Rothko:</strong> in Stertijd blijven alleen kleurvelden over: Pruisisch blauw dat over beenwit schuift, de rivier die als een trage ader haar bed verlegt.</li>
+<li><strong>Hilma af Klint:</strong> elke hand die je speelt is een eigen kleine spiraal. Gestorven handen blijven als bleke jaarringen in het landschap staan.</li>
+<li><strong>Escher:</strong> scroll je uit, dan blijkt het kanaal dat je groef één arcering te zijn in een veel grotere tekening, die pas in Stertijd een vorm heeft.</li>
+<li><strong>Kintsugi:</strong> waar een latere hand het werk van een eerdere hand oppakt, loopt een gouden lijn over de naad.</li>
+</ul>
+<p><strong>3. Kern-loop en besturing</strong></p>
+<ul>
+<li>Scrollwiel: wisselen tussen de drie klokken. Dat is geen pauze: alle drie lopen altijd door.</li>
+<li>Linkermuisknop ingedrukt houden: graven.</li>
+<li>Rechtermuisknop: planten.</li>
+<li>Toets E: je gereedschap neerleggen op de plek waar je staat.</li>
+<li>Toetsen WASD: lopen.</li>
+</ul>
+<p>Alleen in Huidtijd kun je handelen. In Beentijd en Stertijd kun je alleen kijken.</p>
+<p><strong>4. Storyboard in vier scènes</strong></p>
+<p><em>Opening.</em> Een hand, een schop, een droge vlakte. Rechtsboven draaien drie wijzerplaten met één wijzer elk. De buitenste draait zichtbaar, de middelste kruipt, de binnenste lijkt stil te staan. Je graaft. Na negentig seconden wordt je spiraal bleek en valt de schop. De camera blijft staan. Een nieuwe hand komt aanlopen.</p>
+<p><em>Gewoonte.</em> Je leert wat in één huid past: een rieten dam, een moestuin, een hut. Het bloeit snel en het voelt als winnen. Scroll je naar Beentijd, dan zie je je dammen als natte lucifers wegrotten. Alleen een eik die een verveelde hand ooit plantte, staat er nog. Dus bouw je sneller, harder en meer per leven. De vlakte raakt bezaaid met halve hutten.</p>
+<p><em>Het kantelpunt.</em> In Stertijd zie je het voor het eerst: de rivier komt deze kant op. Het duurt geen leven, het duurt veertig levens. Het kanaal dat haar kan ontvangen is breder dan één hand in negentig seconden kan graven. Je staat aan de rand met je schop. Je kunt een hut bouwen die je af ziet komen. Of je graaft drie meter van iets wat je nooit vol zult zien, en legt met toets E je schop op de rand, het handvat naar het westen, waar de volgende moet beginnen.</p>
+<p><em>De stille openbaring.</em> Handen later vind je een schop op een kanaalrand. Het handvat is uitgesleten in de vorm van een greep. Je pakt hem op en hij past. Je graaft verder en legt hem neer. De camera scrollt vanzelf uit, voor het eerst zonder jouw wiel. Het water komt in Stertijd aan als een blauw veld dat langzaam het beenwit inneemt. Langs het hele kanaal staan honderden bleke jaarringen, door één gouden lijn verbonden. Je weet niet welke de jouwe zijn.</p>
+<p><strong>5. Geluidsontwerp</strong></p>
+<p>Er zijn drie lagen die altijd klinken. Het scrollwiel schuift alleen de mix.</p>
+<ul>
+<li><strong>Huidtijd:</strong> een hartslag van filterruis op zeventig slagen per minuut, met het droge tikken van de schop.</li>
+<li><strong>Beentijd:</strong> een lage drone die elke vier minuten één toonstap maakt. Je merkt de melodie pas als je lang blijft.</li>
+<li><strong>Stertijd:</strong> één akkoord dat over de hele speelsessie uitvouwt, met oscillatoren die over tientallen minuten glijden.</li>
+</ul>
+<p>Het sterven van een hand is geen akkoordwisseling. De hartslag stopt en de twee andere lagen gaan door alsof er niets gebeurde. Wie de schop oppakt, hoort de hartslag hervatten op de tel waar de vorige ophield.</p>
+<p><strong>6. Wat de speler impliciet leert</strong></p>
+<p>Jij bent de derde klok niet, je bent een slag van de eerste. Het grootste werk is het werk dat je doorgeeft in een staat waarin een ander het kan oppakken. Onaf is een vorm van af.</p>
+<p><strong>7. Fusie-haakje</strong></p>
+<p><strong>De Neergelegde Schop.</strong> In <em>De Sluiswachter</em> duurt een wachtdienst één nacht, maar sommige werken vragen er twintig. Met het scrollwiel bekijk je de drie klokken. Met één toets leg je je gereedschap neer op onaf werk, zodat de volgende wachter (jij, in een volgende sessie) het vindt met de richting er nog in.</p>
+<hr>
+<h3 id="sec-48">8. KONINGSWATER (Bron VIII: Het Koningswater)</h3>
+<p><strong>1. Titel, genre en kerngevoel</strong></p>
+<p>Meta-interface puzzel. Je hebt één flesje zuur en een scherm vol dingen die vast lijken. De speler voelt kriebel in de vingers en daarna vrije val in de maag, wanneer hij merkt dat ook de rand van het spel oplosbaar is.</p>
+<p><strong>2. Visuele vormtaal</strong></p>
+<ul>
+<li><strong>Kopergravure:</strong> alles wat regel is, is gegraveerd: muren, maar ook de scorebalk, de timer, de knoppen en het kader van het scherm. Ze hebben dezelfde arcering als steen. Dat is de enige hint die het spel geeft.</li>
+<li><strong>Sumi-e:</strong> waar het zuur valt, loopt de gravure uit tot natte inktwas, die als een wolk in het water van de kamer blijft hangen. Niets verdwijnt, alles gaat in oplossing.</li>
+<li><strong>Hilma af Klint:</strong> de speler is een kleine vesica-boog met een druppel erin.</li>
+<li><strong>Escher:</strong> de trap die omhoog leek te gaan, hing aan de regel &quot;boven is boven&quot;. Los je die regel op, dan is het plafond een vloer.</li>
+<li><strong>Rothko en kintsugi:</strong> de vloeistof kleurt met elk opgelost ding dieper goud. In het slot slaat dat goud neer als naden over het papier, precies op de plekken waar ooit een regel stond.</li>
+</ul>
+<p><strong>3. Kern-loop en besturing</strong></p>
+<ul>
+<li>Toetsen WASD: lopen en klimmen.</li>
+<li>Muis: het flesje richten.</li>
+<li>Linkermuisknop ingedrukt houden: druppelen. Hoe langer je houdt, hoe dieper het vreet.</li>
+<li>Rechtermuisknop: opzuigen van wat nog nat is. Een halve vergissing kun je terugnemen, een hele niet.</li>
+</ul>
+<p>Het flesje vult zich alleen bij wanneer je iets van jezelf oplost.</p>
+<p><strong>4. Storyboard in vier scènes</strong></p>
+<p><em>Opening.</em> Een gegraveerde kelder zonder deur. Je druppelt op de muur. Ze bruist en wijkt, en daarachter ligt een gang. Rechtsboven tikt de score op: plus honderd. Het flesje is half leeg.</p>
+<p><em>Verleiding.</em> Je wordt handig. Je lost een slot op, een tralie, een brug die in de weg hing. De score loopt op tot een trotse balk die de hele bovenrand vult. Dan mors je per ongeluk op de timer. Hij bruist weg en de haast is voorbij. Je lacht en gaat op jacht: de regel &quot;sleutels zijn nodig&quot; blijkt een bordje dat je kunt wegvreten. De zwaartekracht hangt als een loden gewicht aan een ketting in kamer negen.</p>
+<p><em>Het kantelpunt.</em> De laatste doorgang is breed en open, en toch kun je er niet door. Na drie pogingen zie je het: de scorebalk boven in het scherm werpt een schaduw, en die schaduw is de balk voor de deur. Alles wat je verzameld hebt, ligt letterlijk dwars. Het flesje is leeg. Het vult alleen bij als je iets van jezelf geeft. Je richt omhoog, naar je eigen getal, en houdt de knop in. De cijfers lopen als inkt langs het scherm naar beneden.</p>
+<p><em>De stille openbaring.</em> Achter de deur is geen kamer. Er is alleen het kader van het spel, gegraveerd als al het andere. Je druppelt. De rand lost op en het archieflinnen loopt door tot waar je browser ophoudt. Dan, heel langzaam, slaat het goud neer. Dunne naden tekenen in het lege papier de plattegrond van alles wat je oploste: de muren, de timer, de balk. Je loopt er dwars doorheen. De lijnen zijn er nog. Ze houden je niet meer tegen.</p>
+<p><strong>5. Geluidsontwerp</strong></p>
+<ul>
+<li>Elke regel heeft een toon. Samen vormen ze een strak, gesloten akkoord dat vanaf de eerste seconde klinkt, zo constant dat je het niet hoort.</li>
+<li>Wie een regel oplost, haalt een stem uit dat akkoord, met een bruisen van hoogdoorgelaten ruis dat over twee seconden uitsterft.</li>
+<li>De speler merkt het akkoord pas op wanneer het gaten krijgt.</li>
+<li>De scorebalk is de grondtoon. Valt die weg, dan zweeft de rest zonder bodem. Dat is een halve minuut ronduit onaangenaam.</li>
+<li>Bij het neerslaan van het goud keren de stemmen terug als boventonen, een octaaf hoger en zonder aanzet: de harmonie zonder het gewicht.</li>
+</ul>
+<p><strong>6. Wat de speler impliciet leert</strong></p>
+<p>Wat vast leek, was afgesproken. Wat je het zorgvuldigst bijhield, kan zelf de balk voor de deur zijn. En wat je oplost, is niet vernietigd: het blijft, alleen niet meer als muur.</p>
+<p><strong>7. Fusie-haakje</strong></p>
+<p><strong>Eén druppel per nacht.</strong> In <em>De Sluiswachter</em> krijg je per nacht één druppel Koningswater. Je kunt er een muur mee oplossen, maar ook een eigen interface-regel: de peilmeter, de reputatieteller, de waarschuwingsbel. Waar je dat deed, blijft een gouden naad in het scherm staan. Het spel speelt daarna echt anders.</p>
+<hr>
+<h3 id="sec-49">9. ADEMRUIMTE (Bron IX: De Grote Kramp)</h3>
+<p><strong>1. Titel, genre en kerngevoel</strong></p>
+<p>Schaarste-strategie met ademhaling als economie. Je beheert geen leger, je beheert één bekken en een handvol schuiven. De speler voelt het in zijn eigen borst: het spel ademt, en na vijf minuten ademt hij mee.</p>
+<p><strong>2. Visuele vormtaal</strong></p>
+<ul>
+<li><strong>Hilma af Klint:</strong> elke wijk is een levende cirkel die uitzet en inkrimpt. Een gezonde wijk ademt traag en wijd.</li>
+<li><strong>De kramp:</strong> een wijk met tekort ademt snel en klein, knijpt samen tot een zwarte veelhoek en schiet stekels naar het licht van de buren.</li>
+<li><strong>Kopergravure:</strong> muren zijn de dichtste arcering op de kaart. Elke muur die je optrekt maakt het papier eromheen donkerder, aan beide kanten.</li>
+<li><strong>Sumi-e:</strong> water is licht. Een gift die door een open kanaal gaat is een heldere penseelstreek. Een gift door de Blinde Duiker loopt onder het papier door en is alleen te zien als een vochtige gloed.</li>
+<li><strong>Rothko:</strong> de Roofheer is een verzadigd, roerloos veld van diep goud. Hij ademt niet. Hij houdt in.</li>
+<li><strong>Escher:</strong> zoom je uit, dan vormen alle cirkels samen één long. De muren zijn de littekens erin.</li>
+<li><strong>Kintsugi:</strong> een wijk die uit kramp ontvouwt, houdt gouden vouwlijnen waar de hoeken zaten.</li>
+</ul>
+<p><strong>3. Kern-loop en besturing</strong></p>
+<ul>
+<li>Spatie ingedrukt houden: jouw bekken ademt uit en overschot komt vrij. Loslaten is inademen.</li>
+<li>Slepen van je bekken naar een wijk: een open kanaal, met jouw zegel erop.</li>
+<li>Slepen met Shift: de Blinde Duiker, een gift zonder afzender.</li>
+<li>Klik op een schuif: openen of sluiten.</li>
+<li>Rechtermuisknop slepen: een muur optrekken.</li>
+<li>Zweven boven een wijk: je hoort en ziet haar adem. Dat is je enige diagnose.</li>
+</ul>
+<p>Er zijn geen getallen.</p>
+<p><strong>4. Storyboard in vier scènes</strong></p>
+<p><em>Opening.</em> Negen cirkels rond een bekken ademen in een losse canon. In het noorden krimpt er één, dan sneller. Ze knakt tot een vijfhoek en een stekel prikt in haar buurvrouw, die begint te hijgen.</p>
+<p><em>Verleiding.</em> Je doet wat verstandig lijkt: een muur om de zieke wijk. De stekels stoppen even en de buren ademen op. Maar achter de muur wordt de vijfhoek een zevenhoek, de stekels komen eroverheen, en nu verkrampt ook de buurvrouw. Meer muren dus. Dan probeer je het edele alternatief: een breed open kanaal, met jouw zegel erop. De wijk ontvouwt meteen, en het plein juicht. Maar er hangt nu een donkere draad tussen haar en jou. Ze ademt alleen nog als jij ademt. Mis je één uitademing, dan klapt ze harder dicht dan ooit.</p>
+<p><em>Het kantelpunt.</em> Je bekken is bijna leeg, drie wijken hangen aan je draden, en de kaart hijgt. In het zuiden ligt de Roofheer, goud en bol, met vijf kanalen wijd open. Hij schreeuwt het hardst om meer. Zweef je boven hem, dan hoor je niets: geen adem. Je sluit zijn schuif. Het voelt wreed en het is juist. Hij sputtert, en na een lange stilte ademt hij voor het eerst uit, en zijn overschot loopt de kaart op. Dan houd je Shift in en geef je je laatste reserve aan de noordelijke wijk. Onder het papier door, zonder zegel. Je eigen cirkel krimpt ervan. Niemand juicht.</p>
+<p><em>De stille openbaring.</em> De noordelijke wijk ontvouwt, langzamer dan met het open kanaal, maar er hangt geen draad aan. Ze ademt op eigen ritme. Even later loopt er een vochtige gloed onder het papier terug naar jouw bekken. Je weet niet van wie. De muren die je bouwde, kun je nu wegslepen. Waar ze stonden, vloeien de cirkels uit tot ze elkaar raken. De camera zoomt uit: één long, met gouden vouwen, die ademt.</p>
+<p><strong>5. Geluidsontwerp</strong></p>
+<ul>
+<li>Elke wijk is een ademstem: roze ruis door een formantfilter, met een amplitudekromme in haar eigen tempo.</li>
+<li>Gezonde wijken liggen in eenvoudige verhoudingen tot elkaar (twee tegen drie, drie tegen vier) en vormen een polyritme dat als branding klinkt.</li>
+<li>Kramp versnelt een stem en trekt het filter omhoog tot een fluitend piepen dat de buren uit de maat duwt.</li>
+<li>Een muur is een laagdoorlaatfilter over alles erachter: je hoort de wijk dan niet minder lijden, alleen doffer.</li>
+<li>De Roofheer is een gat in het klankbeeld: een plek waar de ruis wordt weggezogen.</li>
+<li>Het open kanaal geeft een heldere belklank bij elke gift. De Blinde Duiker geeft niets, en pas veel later een lage, warme toon waarvan je de bron niet kunt aanwijzen.</li>
+</ul>
+<p><strong>6. Wat de speler impliciet leert</strong></p>
+<p>Wreedheid is benauwdheid met stekels. Afsluiten maakt het erger, en geven met je naam erop maakt een ander afhankelijk van jou. Hetzelfde gebaar, de schuif dicht, is bij de één verstikking en bij de ander genezing. Het verschil hoor je alleen als je luistert naar de adem in plaats van naar het geschreeuw.</p>
+<p><strong>7. Fusie-haakje</strong></p>
+<p><strong>De Blinde Duiker met ademdiagnose.</strong> In <em>De Sluiswachter</em> heeft elke wijk een hoorbare adem onder de cursor. Shift-slepen geeft water onder het papier door, zonder zegel, zonder dank en zonder draad. Het spel houdt nergens bij dat jij het was.</p>
+<hr>
+<h3 id="sec-50">10. VRIJGELATEN (Bron X: De Achtste Dag)</h3>
+<p><strong>1. Titel, genre en kerngevoel</strong></p>
+<p>Generatieve bouwsandbox die eindigt met het loslaten van de besturing. De speler voelt eerst de volle, warme macht van maken. Daarna voelt hij trossen in zijn handen trekken, en ten slotte lege handen.</p>
+<p><strong>2. Visuele vormtaal</strong></p>
+<ul>
+<li><strong>Sumi-e:</strong> je bouwmateriaal is overloop. Alleen wat over de rand van je bekken stroomt, kun je vormen. Het is natte, lichte inkt die nog alles kan worden.</li>
+<li><strong>Kopergravure:</strong> wat je vasthoudt, stolt tot scherpe gravure. Een schip onder jouw cursor is haarfijn gearceerd en volmaakt, en beweegt alleen als jij beweegt.</li>
+<li><strong>Hilma af Klint:</strong> elk schip krijgt bij de geboorte een apertuur uit jouw gebaren: spiralen, bogen, kleuren. Het zijn in het begin kleine portretten van je hand.</li>
+<li><strong>Escher:</strong> de trossen tussen jouw cursor en je schepen vormen samen een web. Uitgezoomd is dat web een kooi, met jou in het midden.</li>
+<li><strong>Rothko:</strong> buiten het kader ligt geen zwart. Daar ligt een veld van bleek goud en beenwit dat zich verbreedt naarmate je loslaat.</li>
+<li><strong>Kintsugi:</strong> elke doorgesneden tros laat op het papier een gouden lijn achter, van jouw plek tot de rand.</li>
+</ul>
+<p><strong>3. Kern-loop en besturing</strong></p>
+<ul>
+<li>Linkermuisknop slepen vanuit de overloop: een vorm trekken (romp, zeil, schoep, schuif).</li>
+<li>Loslaten op water: te water laten, met een tros naar je cursor.</li>
+<li>Klik op een schip: sturen.</li>
+<li>Toets N: je naam op de boeg graveren.</li>
+<li>Toets X, drie tellen ingedrukt boven een tros: doorsnijden. Dat kan niet ongedaan worden gemaakt.</li>
+<li>Pijltjestoetsen: de camera. Die werken tot de laatste tros en daarna niet meer.</li>
+</ul>
+<p><strong>4. Storyboard in vier scènes</strong></p>
+<p><em>Opening.</em> Een bekken tot de rand gevuld. Een straaltje loopt over. Je sleept er een boog uit, dan nog een, en er drijft iets. Het volgt je cursor aan een dunne lijn, als een eendje.</p>
+<p><em>Gewoonte.</em> Een vloot. Elke boeg draagt jouw naam in sierlijke gravure. Ze varen in formaties die je met één sleepbeweging tekent. Het is prachtig en het is stil, want niets doet iets wat jij niet deed. Bouw je meer, dan trekken de trossen strakker. Het scherm raakt vol lijnen die allemaal bij jou uitkomen. Je merkt dat schepen aan de rand tegen het kader duwen. Ze willen niet weg van jou. Daar is alleen water.</p>
+<p><em>Het kantelpunt.</em> Je oudste schip hangt met zijn boeg buiten beeld. De tros staat strak als een snaar en trekt je cursor mee. Je houdt X in. Eén, twee, drie. De gravure op de romp wordt nat. De spiraal die jij tekende krijgt een arm erbij die jij niet tekende. De naam op de boeg loopt uit tot een vlek, en het schip vaart het kader uit. De camera wil niet mee. Je snijdt de tweede. Bij de laatste tros aarzel je, omdat je weet wat er dan met de pijltjestoetsen gebeurt.</p>
+<p><em>De stille openbaring.</em> Geen trossen, geen cursor. Het papier verbreedt zich, de randen van het scherm worden horizon. Je invoer doet niets meer, en het spel gaat door. Lang is er alleen water. Dan vaart er iets het beeld binnen dat je half herkent: een romp van jou, met zeilen van een ander schip en een apertuur in een kleur die niet in je palet zat. Het laat langs je lege bekken een straaltje overloop achter en vaart verder. Er komt geen eindscherm. Wie het tabblad dagen later opnieuw opent, vindt een water vol vormen die niemand bouwde.</p>
+<p><strong>5. Geluidsontwerp</strong></p>
+<ul>
+<li>Elk schip is een stem. Onder jouw tros is die stem fasevast gekoppeld aan één moederoscillator: de vloot klinkt als een volmaakt, onbeweeglijk orgelakkoord. Mooi en dood.</li>
+<li>Het doorsnijden van een tros ontkoppelt de stem. Ze gaat licht zweven, krijgt een eigen trage vibrato en kiest daarna zelf tonen uit een toonladder die elk schip langzaam muteert.</li>
+<li>Na drie trossen is er voor het eerst melodie, en die komt niet van jou.</li>
+<li>Na de laatste tros zakt de moederoscillator over een volle minuut weg tot stilte. Wat overblijft is muziek die je niet kunt voorspellen, steeds verder weg in de galm, met af en toe een frase die terugkomt en veranderd is.</li>
+</ul>
+<p><strong>6. Wat de speler impliciet leert</strong></p>
+<p>Zolang je het vasthoudt, is het een verlengstuk van je hand. Het leeft pas als het iets kan doen wat jij niet bedacht. Maken is af wanneer je naam eraf kan en het doorvaart.</p>
+<p><strong>7. Fusie-haakje</strong></p>
+<p><strong>De Tros.</strong> In <em>De Sluiswachter</em> hangt alles wat je bouwt met een zichtbare lijn aan je cursor. Drie tellen X snijdt hem door. Het werk gaat dan zijn eigen geometrie herschrijven, verlaat je kaart en kan nachten later onherkenbaar terugkeren. Het slot van de grote game is de laatste tros: die van het schuifwiel zelf.</p>
+<hr>
+<h3 id="sec-51">Hoe de vijf haakjes in elkaar grijpen</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Haakje</th><th>Game</th><th>Wat het in de fusie toevoegt</th></tr></thead><tbody>
+<tr><td>De Blusbakspiegel</td><td>6</td><td>Bepaalt hoe wijken op jou reageren</td></tr>
+<tr><td>De Neergelegde Schop</td><td>7</td><td>Maakt werk mogelijk dat langer duurt dan één nacht</td></tr>
+<tr><td>Eén druppel per nacht</td><td>8</td><td>Laat je de eigen meters oplossen</td></tr>
+<tr><td>De Blinde Duiker</td><td>9</td><td>Geven zonder dat het spel het bijhoudt</td></tr>
+<tr><td>De Tros</td><td>10</td><td>Het einde: loslaten van het schuifwiel</td></tr>
+</tbody></table></div>
+<p>De Blinde Duiker is alleen geloofwaardig als de reputatieteller oplosbaar is, en dat regelt de druppel uit game 8.</p>
+      <hr>
+      <div id="fusie-blueprint">
+        <p>﻿# HET VERLAAT: DE SLUISWACHTER, bouwbaar blueprint</p>
+<p>Alle drie bestanden gelezen, niets geschreven. Eén afwijking van de storyboards: de Roofheer en de tolgedupeerde zijn geen vaste wijken, maar volgen uit het speelgedrag (zie haakje 3 en 9).</p>
+<h3 id="sec-1">1. De ene kern-loop: schutten</h3>
+<p><strong>Het scherm (één vast beeld, geen scrollen):</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Plek</th><th>Wat er staat</th></tr></thead><tbody>
+<tr><td>Boven</td><td>Bovenpeil (de Voorzee), sumi-e lichtwater</td></tr>
+<tr><td>Midden</td><td>De Kolk, met gegraveerde peilschaal en waarschuwingsbel</td></tr>
+<tr><td>Onder</td><td>Benedenpeil, met de brug over de benedendeur</td></tr>
+<tr><td>Rondom de Kolk</td><td>Vijf wijken als ademende cirkels: Waag, Gasthuis, Blekerij, Werf, Benedenbuurt</td></tr>
+<tr><td>Rechtsonder</td><td>Het koperen schuifwiel, de blusbak ernaast, je eigen huis met huisbekken erachter</td></tr>
+<tr><td>Bovenrand</td><td>De Tolstaat: een gegraveerde balk met munten (de scorebalk)</td></tr>
+<tr><td>Marge</td><td>Drie wijzerplaten; vanaf Akte IV een flesje en een schop</td></tr>
+</tbody></table></div>
+<p><strong>De lus (30 tot 45 seconden per schutting):</strong></p>
+<p>1. Een schip meldt zich boven of beneden. 2. Je draait het wiel: links opent het bovenrinket (Kolk vult), rechts het benedenrinket (Kolk loost), het midden is dicht. 3. Een deur opent vanzelf zodra het peil aan beide kanten gelijk is, en sluit traag (2 s) als het wiel die kant verlaat. 4. Het schip vaart door. 5. Onderweg drinken de wijken via vijf wijkschuiven in de kolkwand, elk op eigen drempelhoogte.</p>
+<p><strong>De drempels:</strong> Waag 0,8, Gasthuis 0,6, Blekerij 0,45, Werf 0,3. De Benedenbuurt drinkt alleen uit wat je loost. Eén variabele (het kolkpeil) bepaalt dus wie er drinkt, en elk schutritme is al een verdeling.</p>
+<p><strong>De twee randtoestanden, zonder game-over:</strong></p>
+<ul>
+<li><strong>Vloed:</strong> ruk je het wiel door het midden, dan staat de ene deur nog open terwijl de andere al opengaat. Een witgouden golf wast inktlijnen weg; ze groeien traag terug.</li>
+<li><strong>Stilstand:</strong> blijft het wiel te lang in het midden, dan slibt het scherm grijs dicht.</li>
+</ul>
+<p><strong>Waarom het niet overladen raakt (harde ontwerpregels):</strong></p>
+<ul>
+<li><strong>Eén gebaar:</strong> vasthouden en langzaam bewegen. Elk van de tien mechanieken is een eigenschap van iets wat er al staat (wiel, peil, wijkcirkel, blusbak, Tolstaat). Geen nieuw paneel.</li>
+<li><strong>Eén nieuw werkwoord per akte</strong>, geïntroduceerd door één object dat zichtbaar verschijnt.</li>
+<li><strong>Maximaal zeven bedienbare dingen:</strong> één wiel, vijf wijkschuiven, één huisschuif.</li>
+<li><strong>Het scherm wordt leger naar het eind:</strong> tolbel, puntenreeks, Tolstaat en ten slotte de besturing verdwijnen.</li>
+</ul>
+<h3 id="sec-2">2. Exacte mapping van de tien haakjes</h3>
+<div class="tbl-wrap"><table><thead><tr><th>#</th><th>Haakje</th><th>Zit in</th><th>Opent</th><th>Grijpt in</th></tr></thead><tbody>
+<tr><td>1</td><td>Dragend contact</td><td>De versnelling van je hand op het wiel. Een ruk geeft een drukgolf, stilhouden bouwt draagkracht op (τ 2,5 s) en laat meer debiet toe</td><td>Akte I, seconde 5</td><td>Meet alles wat volgt: de ruk voedt 3, 5, 6 en de Vloed</td></tr>
+<tr><td>2</td><td>Onherroepelijke lichtkegel</td><td>De cursor is een lantaarn. 1,2 s verwijlen ets een wijk voor die nacht in Goud (kade en tol bestuurbaar) of Water (zorgrinket bestuurbaar). Snelle hand geeft een brede kegel</td><td>Akte I, minuut 1:15</td><td>Bepaalt wie munten geeft (3) en wie adem krijgt (9)</td></tr>
+<tr><td>3</td><td>Erfelijke groef</td><td>Het wiel onthoudt je verdeling en trekt er zelf naartoe. Het muntbakje wordt een tolhuis</td><td>Akte II, opening</td><td>De minst bedeelde wijk levert de gestrande veerman, de meest bedeelde wordt de Roofheer (9)</td></tr>
+<tr><td>4</td><td>Tegenfase</td><td>Wijkadem, brugstappen en jouw klikken vallen in één maat. Het kolkwater gaat klotsen</td><td>Akte II, minuut 1:30</td><td>Kost je de puntenreeks op de Tolstaat (voorbode van 8)</td></tr>
+<tr><td>5</td><td>Lerende schaduw</td><td>Het silhouet in de blusbak, gevoed door je invoer uit I en II. Klik op de blusbak: hij draait het wiel, zonder ruk</td><td>Akte III, opening</td><td>Sluit schuiven in jouw naam (6). Kan de huisschuif niet bewegen</td></tr>
+<tr><td>6</td><td>Blusbakspiegel</td><td>Een schuif hard sluiten op een wijk in kramp tekent een hoek in je cirkel. Wijken verstijven voor een veelhoek</td><td>Zichtbaar vanaf I, telt vanaf III</td><td>Trage heropening laat een hoek vallen en een gouden naad achter</td></tr>
+<tr><td>7</td><td>Neergelegde schop</td><td>Muiswiel wisselt Huidtijd, Beentijd, Stertijd. Toets E legt de schop neer op onaf werk, met richting</td><td>Akte IV, opening</td><td>Blijft bewaard over sessies: de herspeelhaak na 10</td></tr>
+<tr><td>8</td><td>Eén druppel per nacht</td><td>Het flesje in de marge. Sleep het op een muur of op een eigen meter</td><td>Akte IV, minuut 2</td><td>Lost de Tolstaat op, waardoor 9 geloofwaardig wordt</td></tr>
+<tr><td>9</td><td>Blinde Duiker met ademdiagnose</td><td>Spatie boven een wijk laat haar adem horen. Shift-slepen geeft water onder het papier door, zonder zegel, zonder draad, nergens gelogd</td><td>Adem vanaf I, Duiker in IV</td><td>Een open gift maakt een draad, en die draad is een tros (10)</td></tr>
+<tr><td>10</td><td>De Tros</td><td>Alles wat aan je hangt heeft een lijn naar het wiel. X drie tellen snijdt hem door</td><td>Lijnen te zien met Spatie vanaf I, snijden in V</td><td>Sluit af met de tros van het wiel zelf</td></tr>
+</tbody></table></div>
+<p><strong>Geen preekzin:</strong> op het scherm staan alleen de titelcartouche en vijf wijknamen in gravureschrift. Elke les is een gevolg in water, vorm of klank.</p>
+<h3 id="sec-3">3. Vijf akten (richttijd 13:30, snelle hand 10 minuten)</h3>
+<p>De regisseur schakelt op toestand, niet op de klok. Blijft de speler hangen, dan voert hij de druk op.</p>
+<h4 id="sec-4">Akte I: Het schutten, de traagheid en de eerste snede (2:30)</h4>
+<ul>
+<li><strong>Opening:</strong> leeg linnen, één glimmend wiel, één schip met lantaarn voor de bovendeur. De eerste aanraking start ook de audio.</li>
+<li><strong>Eerste ruk:</strong> inkt spat, de bel slaat, het schip slingert. Tweede poging traag: de arcering sluit zich en het water stijgt.</li>
+<li><strong>Na drie schuttingen</strong> tekenen de wijken zich als ademende cirkels.</li>
+<li><strong>Minuut 1:15, de nacht valt:</strong> de wijken worden inktwolken. Je lantaarn ets ze in Goud of Water (rechtermuisknop wisselt). Een brede zwaai in Goud bouwt snel een schitterende stad, en ergens valt een pomp stil.</li>
+<li><strong>Slot:</strong> een schipper laat één munt achter. Naast de benedendeur verschijnt een koperen bakje. De Tolstaat krijgt zijn eerste munt.</li>
+</ul>
+<h4 id="sec-5">Akte II: De geërfde tol en de menigte op de brug (3:00)</h4>
+<ul>
+<li><strong>Opening:</strong> een kleinere hand pakt het wiel. Het bakje is een tolhuis, het wiel draait bijna vanzelf in je oude groeven en elke passage geeft een belletje en een munt. Je huis licht warm op.</li>
+<li><strong>Het muiswiel</strong> naar Beentijd toont de groeven als zwarte voren.</li>
+<li><strong>Minuut 1:00:</strong> de veerman uit je minst bedeelde wijk ligt voor het tolslot met één munt. De tol is zeven. In je hand ligt de geërfde sleutel.</li>
+<li><strong>De keuze:</strong> een kwartslag laat alleen hem door. Doordraaien tegen de groef in laat het mechaniek protesteren, het huislicht doven en de Tolstaat krimpen. Wie doorzet breekt de sleutel. De bel verdwijnt voorgoed uit de muziek en je hoort voor het eerst water onder de poort. Er blijft een gouden naad.</li>
+<li><strong>Gevolg:</strong> de Benedenbuurt kan de brug op. Er ontstaat een optocht.</li>
+<li><strong>De roes:</strong> elke klik op de maat geeft een munt en meer debiet. De wijken ademen gelijk, de cirkels vloeien samen tot één gouden schijf.</li>
+<li><strong>Het gevaar:</strong> het kolkwater klotst mee en er springt een klinknagel.</li>
+<li><strong>Het kantelpunt:</strong> bedien het wiel tussen de slagen. De Weerstem-noot klinkt kaal en schril, de puntenreeks vervalt, de wijken joelen met kleine stekels. Na vier tot zes volgehouden tegenslagen neemt één wijk je ritme over, ontstaat een derde beweging en komt de brug tot rust.</li>
+</ul>
+<h4 id="sec-6">Akte III: De sprekende dubbelganger en de blusbakspiegel (2:30)</h4>
+<ul>
+<li><strong>Opening:</strong> uit de blusbak rijst je silhouet en legt een zwarte hand naast de jouwe. Klik op de blusbak en hij schut, vloeiender dan jij.</li>
+<li><strong>Verleiding:</strong> schepen kiezen zijn timing. Jouw cursorhand verbleekt tot een vlek, zijn gravure wordt fijner.</li>
+<li><strong>De Werf verkrampt</strong> en steekt de Blekerij. De schaduw gooit de schuif dicht, in jouw naam. Dat werkt meteen. Elke harde sluiting tekent een hoek in je spiegelbeeld.</li>
+<li><strong>Bij zeven hoeken</strong> verstijven alle schuiven zodra je cursor nadert. De Werf is ronder dan jij.</li>
+<li><strong>Het kantelpunt, een droge nacht:</strong> het Gasthuis knijpt dicht. De schaduw probeert razendsnel elke verdeling en laat de belofteklank horen. De cirkel van het Gasthuis opent warm, maar haar voorraad blijft gelijk. Hij wijst naar je huisschuif en legt zijn hand erop. Die gaat erdoorheen.</li>
+<li><strong>Jouw hand:</strong> de schuif geeft alleen mee op een lange, ingehouden trek. Eén droog klikje. Je huis wordt donker, je cursor trilt.</li>
+<li><strong>Slot:</strong> heropen de dichtgeslagen schuiven traag. Per schuif valt een hoek van je silhouet en blijft een gouden naad. De schaduw wacht voortaan tot jij beweegt en doet daarna de routine.</li>
+</ul>
+<h4 id="sec-7">Akte IV: De drie klokken, de Roofheer, de Blinde Duiker en het Koningswater (3:30)</h4>
+<p>De volgorde is een ketting: elke stap maakt de volgende nodig.</p>
+<p>1. <strong>Stertijd:</strong> de wijzerplaten lichten op. Uitgescrold zie je de rivier wegdraaien van het Bovenpeil. De toevoergeul die haar terughaalt kost twintig nachten. In de marge ligt een schop. 2. <strong>De Roofheer:</strong> je meest bedeelde wijk is een bol, roerloos goudveld met alle rinketten open, en luidt het hardst. Spatie erboven: geen adem. Sluit zijn schuif traag. Na een lange stilte ademt hij uit en loopt zijn overschot de kaart op. Dit tekent geen hoek, want hij had geen tekort. 3. <strong>Het open kanaal:</strong> sleep water van je huisbekken naar een krampende wijk. Ze ontvouwt direct en er vallen munten, maar er hangt nu een donkere draad aan je wiel. Ze ademt alleen nog als jij schut. 4. <strong>Het Koningswater:</strong> het Bovenpeil zakt verder. Je ziet dat de schaduw van de Tolstaat precies de stuwbalk voor de inlaat is. Sleep het flesje omhoog en houd vast. De munten lopen als inkt omlaag, de grondtoon valt weg (een halve minuut bodemloos) en de Voorzee stroomt binnen. 5. <strong>De Blinde Duiker:</strong> Shift-sleep je laatste reserve naar de noordelijke wijk. Je eigen cirkel krimpt. Niemand juicht, niets telt, de schaduw kan het niet leren. Ze ontvouwt trager, zonder draad. Later loopt een vochtige gloed terug naar je bekken, van onbekende afzender. 6. <strong>De schop:</strong> graaf een stuk geul (vasthouden op de kanaalrand) en leg de schop met E neer, handvat in de graafrichting.</p>
+<h4 id="sec-8">Akte V: De laatste tros (2:00, daarna oneindig)</h4>
+<ul>
+<li><strong>Ochtend:</strong> alle lijnen worden zichtbaar. Het is een web met het wiel in het midden: draden naar wijken, de schaduw, je schepen.</li>
+<li><strong>Snijden:</strong> X drie tellen boven een tros. De wijk neemt haar eigen rinket over en haar spiraal krijgt een arm die jij niet tekende. De schaduw vaart na zijn tros als schipper weg.</li>
+<li><strong>De laatste</strong> is die van het wiel. De regisseur laat de speler hier aarzelen: de tros trekt aan de cursor.</li>
+<li><strong>Daarna:</strong> de invoer doet niets meer. Het wiel draait op de gezamenlijke adem van de wijken, het kader lost op, het linnen loopt tot de browserrand en het goud slaat neer als naden waar ooit regels stonden. Schepen keren terug met rompen van jou en zeilen van een ander.</li>
+<li><strong>Geen eindscherm.</strong></li>
+</ul>
+<p><strong>Herspeelbaarheid:</strong></p>
+<ul>
+<li>Het enige wat nog aanraakbaar is, is de schop op de kanaalrand. Oppakken start een nieuwe wacht met nieuwe seed.</li>
+<li>Bewaard in <code>localStorage</code>: groeven, gouden naden, opgeloste meters, geulvoortgang, de verstreken tijd (de wereld is doorgevaren).</li>
+<li>Elke wacht verschilt echt: andere lenskeuzes, een andere Roofheer, een andere gedupeerde, en meters die er niet meer zijn.</li>
+</ul>
+<h3 id="sec-9">4. Besturing en interface</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Invoer</th><th>Doet</th></tr></thead><tbody>
+<tr><td>Muis bewegen</td><td>Hand en lantaarn. Snelheid bepaalt de kegelbreedte</td></tr>
+<tr><td>Links vasthouden en slepen</td><td>Wiel, wijkschuif, huisschuif, sleutel, flesje, kanaal trekken, graven</td></tr>
+<tr><td>Rechtermuisknop</td><td>Lens wisselen: Goud of Water</td></tr>
+<tr><td>Muiswiel</td><td>Huidtijd, Beentijd, Stertijd (alleen kijken, alles loopt door)</td></tr>
+<tr><td>Spatie vasthouden</td><td>Stil zijn: licht dimt, adem en spanningslijnen worden hoor- en zichtbaar</td></tr>
+<tr><td>Shift bij slepen</td><td>Blinde Duiker</td></tr>
+<tr><td>E</td><td>Gereedschap neerleggen</td></tr>
+<tr><td>X, drie tellen</td><td>Tros doorsnijden, onomkeerbaar</td></tr>
+</tbody></table></div>
+<p>Vier toetsen. De schaduw roep je met een klik op de blusbak, en je neemt over door het wiel te pakken.</p>
+<p><strong>Begrip in vijf seconden:</strong></p>
+<ul>
+<li>Het wiel is het enige wat glimt en zacht ademt.</li>
+<li>De cursor is een handschaduw die zich bij het wiel tot greep opent.</li>
+<li>Het wachtende schip knippert met zijn lantaarn.</li>
+<li>De eerste ruk straft zichtbaar en hoorbaar, de eerste trage trek beloont. Dat is de hele tutorial.</li>
+</ul>
+<p><strong>Diegetische UI, allemaal gravure en dus allemaal oplosbaar:</strong> peilschaal, waarschuwingsbel, Tolstaat, wijzerplaten, het kader. Geen getallen, behalve munten die je kunt tellen. Een nieuwe toets wordt eenmalig getoond als klein gegraveerd teken op het object zelf (een X op de strakke tros, een E op de steel).</p>
+<h3 id="sec-10">5. Procedurele Web Audio</h3>
+<p><strong>Graaf:</strong> bronnen naar zes bussen (<code>water</code>, <code>koper</code>, <code>adem</code>, <code>brug</code>, <code>regels</code>, <code>vrij</code>), dan een galm (convolver met zelf gegenereerde ruisstaart van 2,8 s), een compressor en de uitgang. Eén gedeelde ruisbuffer, maximaal 24 oscillatoren, geen ScriptProcessor. Een planner met 100 ms vooruitblik op <code>currentTime</code> loopt door zonder invoer.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Laag</th><th>Synthese</th></tr></thead><tbody>
+<tr><td>Waterruis</td><td>Roze ruis per waterlichaam door een banddoorlaat. Sterkte volgt het debiet. De Kolk klinkt als een vollopende fles: 180 + 500·peil Hz, zodat je het peil hoort als de peilschaal is opgelost</td></tr>
+<tr><td>Koperen klik</td><td>Ruisstoot van 8 ms door vijf resonantiefilters (Q 30) op D. Rustig: verhoudingen 1, 1,5, 2, 3, 4. Ruk of veel hoeken in de blusbak: verschuiving naar 1, 1,47, 2,09, 2,56, 3,7</td></tr>
+<tr><td>Wijkadem</td><td>Roze ruis door twee formanten per wijk, omhullende in eigen tempo, verhoudingen 2:3:4. Kramp: tot drie keer sneller, formant naar 2,8 kHz. Gesloten schuif: laagdoorlaat 400 Hz. Roofheer: stil, plus een hap uit de waterbus zolang je erboven hangt</td></tr>
+<tr><td>Brug en koor</td><td>Drie gedeelde zaagtandstemmen met formanten op 96 slagen per minuut. Brugtoon van 55 Hz met een zwevende tweede oscillator, sterkte volgt de uitslag</td></tr>
+<tr><td>Weerstem-noot</td><td>Eén droge stem zonder galm, een kleine secunde boven het koor. Volgt een wijk, dan komt er een kwint bij; de derde melodie wordt uit dat interval gegenereerd</td></tr>
+<tr><td>Schaduw</td><td>Jouw klik, maar exact op de tel en eerst hol (smal filter, 120 ms vertraagd). Belofteklank: alle boventonen boven 800 Hz, geen lichaam. Echte huisschuif: alles zakt 400 ms lang 18 dB, dan één droge tik met een stoot op 90 Hz</td></tr>
+<tr><td>Regelakkoord</td><td>Elke meter is een zachte, constante toon: Tolstaat D2, peilschaal A2, bel F♯3, kader D3, wijzerplaten A3. Oplossen: stem eruit, twee seconden bruisen (ruiskorrels 4 tot 9 kHz). In het slot keren ze een octaaf hoger terug, zonder aanzet</td></tr>
+<tr><td>Drie klokken</td><td>Huid: hartslag van filterruis op 70. Been: drone die per akte één toon stijgt. Ster: één akkoord dat over de hele sessie uitvouwt. Het muiswiel schuift alleen de mix</td></tr>
+<tr><td>Slot</td><td>Alle stemmen hangen eerst fasevast aan één moederoscillator. Per gesneden tros een eigen oscillator met drift van 7 cent, traag vibrato en een Markov-wandeling over een ladder die per schip muteert. Na de laatste tros zakt de moeder in 60 s weg</td></tr>
+</tbody></table></div>
+<h3 id="sec-11">6. Module-splitsing voor <code>game\</code></h3>
+<p>Kale ES-modules, geen build, geen afhankelijkheden. Vaste simulatiestap van 60 Hz met interpolatie in de render, seeded toeval, geen allocaties per frame, <code>devicePixelRatio</code> begrensd op 2. Statische lagen (linnen, arceringen per dichtheid, goudlaag) staan in offscreen canvassen.</p>
+<pre><code>
+game/
+  index.html  style.css
+  src/main.js          lus, stap, opstart
+  src/state.js         één World-object, opslaan en laden
+  src/bus.js           gebeurtenissen (enige koppeling sim, render, audio)
+  src/rng.js  src/input.js   hand: snelheid, versnelling, ruk
+  src/akten.js         regisseur, toestandsmachine per akte
+  src/sim/hydro.js     peilen, wiel met massa, deuren, drukgolf, klotsen
+  src/sim/wijken.js    adem, kramp, stekels, Roofheer, draden
+  src/sim/schepen.js   schepen, tol, trossen, mutatie
+  src/sim/brug.js      menigte (Kuramoto) en resonantie
+  src/sim/schaduw.js   gedragsmodel uit Akte I en II
+  src/sim/erfenis.js   groeven, sleutel, klokken, schop
+  src/sim/koningswater.js   register van oplosbare dingen
+  src/render/  papier, gravure, water, aperturen, lantaarn, ui, goud
+  src/audio/   engine, water, koper, adem, brug, regels, klokken, vrij
+  test/        sim-tests in Node, zonder browser
+</code></pre>
+<p><strong>Het contract dat Neon eerst vastlegt:</strong> de vorm van <code>World</code> en de lijst gebeurtenissen (<code>ruk</code>, <code>klik</code>, <code>vloed</code>, <code>hoek</code>, <code>opgelost</code>, <code>tros_door</code>, <code>akte</code>). De simulatie kent geen canvas en geen audio. Render en audio lezen alleen <code>World</code> en de bus.</p>
+<p><strong>Verdeling:</strong></p>
+<div class="tbl-wrap"><table><thead><tr><th>Wie</th><th>Slice</th></tr></thead><tbody>
+<tr><td>Astra 6.3, slice A</td><td><code>input</code>, <code>sim/*</code>, <code>state</code>, plus de Node-tests</td></tr>
+<tr><td>Astra 6.3, slice B (of Fable 5.2 parallel)</td><td><code>render/<em></code> en <code>audio/</em></code>, tegen een nagespeelde <code>World</code></td></tr>
+<tr><td>Neon</td><td>Contract, <code>main</code>, <code>akten</code>, afstemmen van drempels, integratie, 60 fps-meting, eigen schermafdruk per akte</td></tr>
+</tbody></table></div>
+<p>De mappen overlappen niet, dus A en B kunnen tegelijk.</p>
+<p><strong>Bouwvolgorde:</strong> elke mijlpaal is speelbaar.</p>
+<p>1. Akte I zonder nacht (wiel, peil, ruk, klik). 2. Lantaarn en wijkadem. 3. Akte II. 4. Akte III. 5. Akte IV. 6. Akte V en opslag.</p>
+<p><strong>Kernformules voor de tests:</strong></p>
+<ul>
+<li><strong>Wiel:</strong> <code>θ&#x27;&#x27; = k(θ_hand - θ) - cθ&#x27;</code>. Drukgolf als <code>|θ&#x27;|·|θ&#x27;&#x27;|</code> boven de drempel komt.</li>
+<li><strong>Debiet:</strong> <code>q = c·open·√(peilverschil)</code>, begrensd door de draagkracht <code>0,3 + 0,7·D</code>.</li>
+<li><strong>Kramp:</strong> <code>smoothstep</code> van voorraad 0,35 naar 0,1. Het aantal hoeken loopt van 3 tot 7.</li>
+<li><strong>Klotsen:</strong> gedempte oscillator, aangedreven door stappen en klikken. Een klik tegen de snelheid in haalt energie eruit.</li>
+</ul>
+<p><strong>Vijf verplichte tests:</strong></p>
+<ul>
+<li>Een ruk geeft een drukgolf, een trage trek niet.</li>
+<li>Door het midden rukken geeft Vloed.</li>
+<li>Zes klikken in tegenfase halveren de uitslag.</li>
+<li>Een Shift-gift laat geen spoor in <code>World.log</code> of in het schaduwmodel.</li>
+<li>Na de laatste tros verandert de wereld nog, terwijl de invoer niets meer doet.</li>
+</ul>
+<h3 id="sec-12">Drie risico&#x27;s om bij de bouw te bewaken</h3>
+<ul>
+<li><strong>Akte IV is het volst.</strong> De ketting van zes stappen werkt alleen als de regisseur er één tegelijk aanbiedt. Blijkt 3:30 te krap, schuif dan het open kanaal (stap 3) naar het slot van Akte III.</li>
+<li><strong>De tegenfase moet zichtbaar zijn, niet alleen hoorbaar.</strong> Teken het klotsen als een golf langs de peilschaal, zodat ook een speler zonder geluid het moment vindt.</li>
+<li><strong>Het slot zonder invoer voelt als een vastloper</strong> als de schop niet binnen tien seconden zacht oplicht. Dat ene signaal is nodig.</li>
+</ul>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

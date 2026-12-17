@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F3EDE0">
+  <link rel="icon" href="data:,">
+  <title>Het Verlaat: De Sluiswachter</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <canvas id="verlaat-canvas" width="1280" height="720" tabindex="0" aria-label="Het Verlaat. Sleep het wiel naar links of rechts. Houd Spatie vier seconden vast voor een gebaar."></canvas>
+    <footer>
+      <a href="../">
+        <svg viewBox="0 0 42 18"><path d="M40 9H2L14 3 9 9l5 6L2 9M36 5l-6 4 6 4"/></svg>
+        Verlaatkaart
+      </a>
+      <nav aria-label="Kies een akte">
+        <button aria-label="Akte I">I</button><button aria-label="Akte II">II</button>
+        <button aria-label="Akte III">III</button><button aria-label="Akte IV">IV</button>
+        <button aria-label="Akte V">V</button>
+      </nav>
+      <section>
+        <button id="silence" aria-label="Stilte, vier tellen vasthouden voor hulp" title="Spatie">
+          <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><path d="M9 17v4h18v-4M14 13q4-5 8 0"/></svg>
+        </button>
+        <button id="sound" aria-label="Geluid" aria-pressed="false">
+          <svg viewBox="0 0 36 36"><path d="M5 15h5l7-7v20l-7-7H5z"/><path class="waves" d="M21 13q5 5 0 10M25 9q9 9 0 18M28 6q12 12 0 24"/><path class="mute" d="m22 14 8 8m0-8-8 8"/></svg>
+        </button>
+      </section>
+    </footer>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
