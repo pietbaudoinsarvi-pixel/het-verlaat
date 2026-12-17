@@ -2010,6 +2010,17 @@ window.VERLAAT_DATA = {
         "Mondschijn",
         "Slagrecht"
       ]
+    },
+    {
+      "term": "Het Flexibele Ego (Ahamkara)",
+      "sourceId": "src-8",
+      "branchId": "hand",
+      "shortDef": "Het ego niet loslaten maar cultiveren tot zijn meest effectieve, lenige vorm: de regels van de plek leren kennen en ze daarna ontstijgen.",
+      "deepNote": "Een schipper zonder roer komt de sluis niet uit. Het ego is geen vijand om te slopen, maar een gereedschap dat je scherp en buigzaam houdt zonder ermee samen te vallen.",
+      "relatedTerms": [
+        "Speelernst",
+        "Schepselrecht"
+      ]
     }
   ]
 };
