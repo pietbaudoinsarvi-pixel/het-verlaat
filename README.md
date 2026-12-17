@@ -17,6 +17,7 @@
 2. **Het Verlaat: De Sluiswachter (`/game/`)**: een speelbare 60fps HTML5 Canvas + procedurele Web Audio browser-videogame in een unieke visuele fusie van 17e-eeuwse kopergravure, Japanse *sumi-e* en *kintsugi*, Hilma af Klint-geometrie en Rothko/Escher-omkering. De game leert alle tien wetten van *Het Verlaat* volledig impliciet, zonder één belerende zin.
 3. **De 10 Uitgebreide Videogame-Storyboards & Fusie-Blueprint (`/storyboards/` en `docs/`)**:
    - [docs/10-mystieke-raamwerken.md](docs/10-mystieke-raamwerken.md)
+   - [docs/de-zeven-kluisdeuren-chakratheorie.md](docs/de-zeven-kluisdeuren-chakratheorie.md) (onze oorspronkelijke 7-chakratheorie: de zeven waterstanden van de schutsluis, interoceptie, dominantie, lichaamsfocus en muzikale boventoonreeks)
    - [docs/10-game-storyboards.md](docs/10-game-storyboards.md)
    - [docs/game-fusion-blueprint.md](docs/game-fusion-blueprint.md)
 
